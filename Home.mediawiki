@@ -4,11 +4,11 @@ Welcome to the HFIM-BS wiki!
 
 == Why the Name HFIM-BS ? ==
 
--BS =  Brainstorm/Blue Sky/Bullsh**t -   my catchall term for  forward-looking discussions, wish lists, etc.
+* BS =  Brainstorm/Blue Sky/Bullsh**t -   my catchall term for  forward-looking discussions, wish lists, etc.
 
-HFIM =  Human Friendly Information Management
+* HFIM =  Human Friendly Information Management
 
-HFIM = PIM +  collaboration + ...
+* HFIM = PIM +  collaboration + ...
 
 I want to be able to manage personal stuff, like personal notes, email, calendar, contacts...
 
