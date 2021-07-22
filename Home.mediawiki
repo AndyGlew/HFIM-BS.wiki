@@ -19,7 +19,7 @@ A term like " Human Information Management"  sounds too much like HR  within a c
 But I also want information management tools  for things like bibliographies and patents,  that are more human friendly than the crap that already exists. Hence "Human Friendly".  
 
 
-== [[Brain Dump]] - BS = Bluesky Brainstorming Bullsh**t ==
+== [[Brain Dump]] - [[BS = Bluesky Brainstorming Bullsh**t]] ==
 == [[Catch-All]] ==
 
 
