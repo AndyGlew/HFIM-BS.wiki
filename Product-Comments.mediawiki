@@ -1,0 +1,42 @@
+== Why [[Product Comments]]? ==
+
+Some of what I write may take the form of [[Product Comments]]. 
+Which as I explained below I will also call  UXN (User Experience Notes),  particularly as a tag.
+
+This applies to both HFIM-BS and many other areas.
+(See [[Topic Wikis need Shared Boilerplate]] --  which is in itself a [[special case HFIM-BS topic|Hierachy, Dag, and Subsettable]].)
+
+for example::
+* I may be using an app that is arguably HFIM related
+** like Google  Drive or Microsoft OneNote
+* I find something annoying
+** this may be a new realization
+** or an example of a long-standing pet peeve or complaint
+* I write it up
+
+This wiki page  may collect, as a catchall, and organize such [[Product Comments]].
+
+== ISO Acronym/Tag for Product Comment ==
+
+I would like to have a nice compact acronym for product comments,  which I expect to be a fairly common tag or label in this wiki (if I had tags her with labels. 
+* UX = User eXperience ...  
+** but  this acronym and phrase  already has a meeting
+**  related not exactly the same
+**  what most people call UX might be called specifically "Design for User Experience"
+
+UXX =  User eXperience eXperience =  attractive and fun, but possibly easy to confuse UXX with UX
+
+UXN =  User eXperience Note(s) <---  I'll try this
+
+
+
+== [[Catch-All]] ==
+
+* [[special handling for links to current wiki page]] 
+**  [[support for refactoring edits]]
+
+* [[UXN: Google Drive folders versus  Gmail labels]]
+* [[UXN: Google Drive symlinks suck]]
+
+
+
