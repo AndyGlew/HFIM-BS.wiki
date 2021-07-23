@@ -18,3 +18,7 @@ UXW  = User Experience Wish
 == BS ==
 
 [[BS = Bluesky Brainstorming Bullshit]]
+
+== wiki ==
+
+Topics related to [[Wiki]]s may be tagged [[tag:#wiki]]
