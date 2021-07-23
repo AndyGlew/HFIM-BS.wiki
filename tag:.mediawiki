@@ -1,5 +1,6 @@
 See [[Tags for This Wiki]] and the [[tag:#tagName]]  syntax.
 
+= List of Tags  =
 
 == TagName ==
 
