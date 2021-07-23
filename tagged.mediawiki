@@ -1,0 +1,7 @@
+== UXN ==
+
+UXN = User Experience Note
+
+== UXW ==
+
+UXW  = User Experience Wish
