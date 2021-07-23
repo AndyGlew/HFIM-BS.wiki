@@ -8,7 +8,11 @@ Therefore I am looking for a  wiki syntax that works on the existing GitHub/Goll
 
 I would have liked to do something like [[tag:TagName]] or [[tag:#TagName]]. 
 
-=== [[tags:tag#TagName|]]  ===
+In straight text [[tags:tag#TagName|]]
+[[tags:tag#TagName|]]
+<NOWIKI>[[tags:tag#TagName|]]</NOWIKI>
+
+===  but it does not work in a heading [[tags:tag#TagName|]] ===
 
 
 Using "tagged" rather than "tag" as in [[tag#TagName]], since [[Tags and Labels]]  are a big topic for this wiki,
