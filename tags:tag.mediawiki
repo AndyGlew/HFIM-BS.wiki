@@ -8,6 +8,8 @@ Therefore I am looking for a  wiki syntax that works on the existing GitHub/Goll
 
 I would have liked to do something like [[tag:TagName]] or [[tag:#TagName]]. 
 
+[[tags:tag|]] pipe trick
+
 In straight text [[tags:tag#TagName|]]
 [[tags:tag#TagName|]]
 <NOWIKI>[[tags:tag#TagName|]]</NOWIKI>
