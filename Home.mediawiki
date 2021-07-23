@@ -20,8 +20,10 @@ But I also want information management tools  for things like bibliographies and
 
 
 == [[Catch-All]] ==
-=== [[Brain Dump]] - [[BS = Bluesky Brainstorming Bullshit]] ===
+=== [[Brain Dumps]]
+=== [[BS = Bluesky Brainstorming Bullshit]] ===
 === [[Product Comments]] ===
+
 
 
 
