@@ -14,3 +14,7 @@ UXN = User Experience Note
 == UXW ==
 
 UXW  = User Experience Wish
+
+== BS ==
+
+[[BS = Bluesky, Brainstorm, or Bullshit]]
