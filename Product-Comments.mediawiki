@@ -1,7 +1,7 @@
 == Why [[Product Comments]]? ==
 
 Some of what I write may take the form of [[Product Comments]]. 
-Which as I explained below I will also call  UXN (User Experience Notes),  particularly as a tag.
+Which as I explained below I will also call [[UXN]] (User Experience Notes),  particularly as a tag.
 
 This applies to both HFIM-BS and many other areas.
 (See [[Topic Wikis need Shared Boilerplate]] --  which is in itself a [[special case HFIM-BS topic|Hierachy, Dag, and Subsettable]].)
