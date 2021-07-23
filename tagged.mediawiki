@@ -1,3 +1,7 @@
+I complain a lot about [[Tags and Labels]], But I actually like them, or at least I would like them if some of the most annoying issues about them were resolved --  which is  a big part of this [[HFIM-BS wiki|Home]].
+
+Unfortunately the [[GitHub/Gollum wiki]] that I am using  does not support tags.   Or perhaps not  exactly unfortunate -  it  encourages me to  code tools that support my proposals to improve [[Tags and Labels]],  although necessarily off-line so long as I am using this GitHub/Gollum wiki
+
 == UXN ==
 
 UXN = User Experience Note
