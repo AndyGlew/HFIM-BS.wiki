@@ -32,7 +32,7 @@ also
 
 UXW = User Experience Wish <--  for comments that are less tied to particular application
 
-[[tag#UXN|]] and [[tagged#UXW]]  will be used as [[tags for this wiki]].  
+[[tag:.UXN|]] and [[tagged#UXW]]  will be used as [[tags for this wiki]].  
 I complain about [[Tags]], but I want to use them, especially if  them of these ideas about tags are addressed.
 
 == [[Catch-All]] ==
