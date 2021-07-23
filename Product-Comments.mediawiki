@@ -6,7 +6,7 @@ Which as I explained below I will also call [[UXN]] (User Experience Notes),  pa
 This applies to both HFIM-BS and many other areas.
 (See [[Topic Wikis need Shared Boilerplate]] --  which is in itself a [[special case HFIM-BS topic|Hierachy, Dag, and Subsettable]].)
 
-for example::
+for example:
 * I may be using an app that is arguably HFIM related
 ** like Google  Drive or Microsoft OneNote
 * I find something annoying
@@ -28,7 +28,12 @@ UXX =  User eXperience eXperience =  attractive and fun, but possibly easy to co
 
 UXN =  User eXperience Note(s) <---  I'll try this
 
+also
 
+UXW = User Experience Wish <--  for comments that are less tied to particular application
+
+[[tag:UXN]] and [[tag:UXW]]  will be used as [[tags for this wiki]].  
+I complain about [[Tags]], but I want to use them, especially if  them of these ideas about tags are addressed.
 
 == [[Catch-All]] ==
 
