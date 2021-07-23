@@ -17,4 +17,4 @@ UXW  = User Experience Wish
 
 == BS ==
 
-[[BS = Bluesky, Brainstorm, or Bullshit]]
+[[BS = Bluesky Brainstorming Bullshit]]
