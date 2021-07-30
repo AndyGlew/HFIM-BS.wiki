@@ -4,7 +4,7 @@ It is good for a wiki to have a Table Of Contents (TOC). A tree structured organ
 Such TOC's are convenient for readers.  In particular for readers who want to study all or at least a large part of the content.
 
 It is a pain to have to manually maintain such a table of contents.
- 
+
 Many of the interfaces to automatically generate such a table of contents are suboptimal. E.g.  in Atlassian's Confluence wiki, you can set a parent for a page, and there is a GUI  where you can drag pages and subtrees around and play some beneath other pages.  But it can be a pain to have to set these things up.
 
 Then, of course, there is a question of how to arrange or sort the list of pages  and/or subtrees beneath any particular parent node.
