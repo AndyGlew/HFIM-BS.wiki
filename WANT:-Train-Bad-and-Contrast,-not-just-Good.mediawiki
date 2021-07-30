@@ -1,9 +1,25 @@
-See 
-https://github.com/AndyGlew/manx-UI--Speech/wiki/WANT:-Train-Bad-and-Contrast,-not-just-Good
+See this page
+[https://github.com/AndyGlew/manx-UI--Speech/wiki/WANT:-Train-Bad-and-Contrast,-not-just-Good WANT: Train Bad and Contrast, not just Good]
+in the [https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki].
+
+---
 
 Although I first  created a wiki link 
 to the unwritten wiki page topic
 here in the [https://github.com/AndyGlew/HFIM-BS/wiki HFIM-BS/wiki]
 it actually is more appropriate to  place it in the
-[https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki]
+[https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki].
+
+Where manx-UI stands for Minority, Alternative, New, and eXtended  User Interfaces.
+Minority =  like speech recognition, used  by relatively small markets.
+
+Although obviously Human Friendliness  is the motivation for such manx-UIs,
+this HFIM-BS/wiki  is not so much about recognizing natural forms of input,
+as it is about organizing them, managing information.
+
+...  Actually^2,  it would be better if this HFIM-BS/wiki and the manx-UI--Speech/wiki
+could live in the same  wiki/repo. 
+Unfortunately the GitHub technology available does not make it convenient 
+to have partial or nested  or overlapping information stores. 
+And *that* should be an HFIM-BS  issue.  TBD: [[Ad Hoc Subsetting of Information Repositories]]
 
