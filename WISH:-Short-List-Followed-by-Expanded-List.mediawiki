@@ -1,0 +1,35 @@
+This wish has N aspects: 
+(1) a short compact summary, 
+(1a) inline in a paragraph, 
+or (1b) as a separate but still compact list;
+(2) the expanded items;
+(3)  auto updating features.
+
+Above is the inline summary list.
+
+Here is a compact separate list
+# a short compact summary 
+## inline in a paragraph 
+## a separate but still compact list
+# the expanded items
+# auto updating features
+
+Here are expansion paragraphs:
+
+<B>(1) A Short Compact Summary</B>: 
+I often find it useful to start explanation as
+"This topic has three subtopics: A, B, C."
+
+<B>(1a) Inline in a Paragraph</B>: yada yada yada
+
+<B>(1b)A Separate but Still Compact List</B>:
+Indeed,  I would like generically to be able to switch from an inline list,  with multiple items in the same paragraph, to a list with  1 line for each item.
+
+<B>(2)The Expanded Items</B>:  beginning with the short heading that was in the compact list,  by providing more stuff,  more text.
+Perhaps just a single  paragraph, with the short heading bolded at the beginning. Perhaps  distinct sections.
+
+<B>(3) Auto Updating Features</B>:
+* edit the compact headings ==> automatically update the headings in the expanded lists,  and vice versa
+* reorder ...
+*  keep the count of subitems consistent
+*  change capitalization between the inline and out of line compact and expanded lists
