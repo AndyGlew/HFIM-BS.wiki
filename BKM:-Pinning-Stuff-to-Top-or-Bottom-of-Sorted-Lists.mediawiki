@@ -1,0 +1,36 @@
+When a user interface has linear lists of items,  that you typically keep in sorted order,  or (better)  which can be ported in different orders dynamically,  it is good to also have the ability to "pin"  certain items to the top or bottom of such a list.
+
+This is fairly common in many user interfaces. (Of course, I cannot find an example right now. TBD)
+
+== WANTED: Pinning in OneNote ===
+
+[[tag:#UNW]]
+
+I am  moved to write this somewhat boring BKM because I found myself wishing for this in [[Microsoft OneNote]] -  my [[current note taking software]].
+
+Long ago I wrote a Onetastic macros to sort  the pages in a section.  E.g. by date, interpolating headings. E.g. by name. Etc.
+
+And in a section of moderate size I decided I wanted a topic page pinned to the top. Whereas I always want the ability to sort the remaining pages  by date, time, etc.
+
+Some applications make pinning a property of the item within the list.   OneNote does not currently have that, so I used a kluge,  creating a placeholder page
+
+* stuff that I want pinned to the top of the list
+* more stuff that I want pinned to the top the list
+* ======  in stuff above/sort stuff below
+* page1 
+* page29
+* page3
+* ...
+
+TBD: I have not yet modified my sort macros for OneNote to do this.
+
+== Generalizing ==
+
+In my OneNote  wish/example there would only be one set of pinned items, the rest of  then would be sortable.
+In such a world beginning would be a property of the item.
+
+However, we could imagine that there might be multiple views of a set of items,  each having different pinned items.
+
+Lest this sound contrived,  let me say that it is very much related to a tool that I wrote long ago
+to allow [[Automatic Wiki TOC with Manual Override]]. 
+This corresponds to the [[BKM: Pinning Stuff to Top or Bottom of Sorted Lists]] -  but for a  nonlinear tree structure.  The  leaf children of a node could be considered a list, the manually reordered stuff the pinned pages, and the automatically added stuff the unpinned stuff.  Although of course one might also want separate sort criteria for the pinned and unpinned stuff.
