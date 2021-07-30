@@ -10,7 +10,7 @@ e.g. if I have an arbitrary tree of library source code
 (this is a somewhat reduced view of my personal source code tree).
 
  <nowiki>
-src
+ src
  +------- libag
  |	  |---- banner
  |	  |---- bitpattern
