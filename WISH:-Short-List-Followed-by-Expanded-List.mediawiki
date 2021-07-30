@@ -33,3 +33,6 @@ Perhaps just a single  paragraph, with the short heading bolded at the beginning
 * reorder ...
 *  keep the count of subitems consistent
 *  change capitalization between the inline and out of line compact and expanded lists
+
+Yes, I know,  the subsection numbering  in my example is inconsistent (1a), (1b) vs (1i) (1ii). 
+Need I say more?
