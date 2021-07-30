@@ -1,3 +1,4 @@
+== Ad Hoc Subsetting of Information Repositories ==
 For example, I would like to have an overall personal MEMEX.
 Perhaps a personal notetaking system, or personal wiki.
 
