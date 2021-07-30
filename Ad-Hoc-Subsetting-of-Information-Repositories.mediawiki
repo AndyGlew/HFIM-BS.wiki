@@ -1,0 +1,187 @@
+For example, I would like to have an overall personal MEMEX.
+Perhaps a personal notetaking system, or personal wiki.
+
+But I might like to export or not the entire thing, but nice subsets. Perhaps hierarchical,  crosscutting.
+
+I assume that every such information repository has a version control system.  
+So this topic also amounts to being able to have arbitrary and ad hoc submodules within a version control repository.
+
+e.g. if I have an arbitrary tree of library source code
+(this is a somewhat reduced view of my personal source code tree).
+
+<code>
+src
+ +------- libag
+ |	  |---- banner
+ |	  |---- bitpattern
+ |	  |---- builtin_initialization
+ |	  |---- checked_ptr
+ |	  |---- code_location
+ |	  |---- component
+ |	  |	 +------- SimpleScalar-libag-component
+ |	  |---- Context_Report
+ |	  |---- error
+ |	  |---- error_stream
+ |	  |---- fmt
+ |	  |---- getter_setter
+ |	  |---- indented_ostream
+ |	  |---- interval
+ |	  |---- IO_converter
+ |	  |---- libuarch
+ |	  |	 +------- cache-array
+ | 	  | 	 +------- memory_image
+ |	  |	 +------- multilevel_cache
+ |	  |	 +------- SimpleScalar-libag-libuarch
+ |	  |---- misc
+ |	  |---- new-libag-ideas
+ |	  |	 +------- quantiles
+ |	  |---- number
+ |	  |---- regd_ptr
+ |	  |---- smart_ptr
+ | 
+ +------- new-libraries
+ |	  |---- dynotype
+ |	  |---- eprintf
+ |	  |---- indented-printf
+ |	  |---- malloc_check
+ |  
+ +------- new-library-ideas
+ |	  |---- to_stream_to_string_formatter
+ |	
+ +------- tools
+ |	  |---- create-symlinks
+ |	  |---- guess-location
+ |	  |---- manage-RCS-sharing
+ |	
+ +------- wiki-hacking
+</code>
+
+===  Arbitrary Subsetting ===
+
+Each of those directories is designed  to be a completely self standing repository.
+where there are cross-references, each knows how to extract  the things it depends on within itself.
+
+I would like to be able to  extract a subset corresponding to any of the  above mentioned directories.
+not necessarily just  a single subtree, but perhaps two or three separate subtrees,  extracted/cloned together,
+but without anything other than what you have specified and what it requires.
+
+WITHOUT having to clone the entire version history of the entire repository. [*]
+
+(Many of the git approaches to doing this amount to cloning the entire .git, but only extracting a subset of files into the  working tree.)
+
+=== Ad Hoc ===
+
+In theory I could do this by making each subtree  into its own GitHub submodule/repository. And each sub subtree. And so on.
+
+This is obviously klugey. 
+And if you want to compose your extracted subset of several trees, possibly overlapping with respect to dependencies,
+well  the submodule  at every directory including subdirectories kluge does not work.
+To make it convenient you would have to define all such subsets in advance.
+
+Overall  this subdirectory kluge it is a priori:  you have to have setup the submodules in advance.
+What I want is something that is ad hoc, or a posteriori.
+
+=== Why? ===
+
+* Q: why ad hoc? 
+* A: I am lazy.  
+** I don't want to do work  like defining  of modules unless they are actually needed. 
+** But I also want the work to extract an arbitrary subset  to be minimal, so I'm not delayed when I actually do need it.
+
+Yes, structuring my source tree so that every module is independent was a bit of work. 
+But is also  as saved me me a great amount of work, sharing modules
+
+* Q: why arbitrary? 
+* A:  because I often use my personal modules in projects that are not just me.
+**  E.g. in a company project, if  the company allows me to do so.
+**  ditto multiuser nonproprietary  projects
+**  heck, I share them between my own projects
+
+No foreign project that  is willing to use some of my personal libraries wants to import the whole effing source tree.
+They want only the minimal subset of libraries, header files, that are needed.
+
+* Q: why arbitrary? 
+* A:  licensing and intellectual property issues
+**  it may not be permissible for some people to extract/clone my entire repository
+
+Yes, I know how to filter out references to inappropriately licensed code from most DVCS  repositories.
+but I don't necessarily want to have to do this just so that somebody else can avoid such problems.
+*I*  may be okayed with the licensing, but they might not be.
+I want them to be able to conveniently extract just the stuff they want and are  willing to accept the licensing of.
+
+...  and furthermore ...
+* I do version control
+* they do version control
+* => separate repositories, overlapping but not supersets or subsets of each other.
+
+=> The ability to concatenate or merge completely different sets of two completely different repositories, with or without shared history.
+make modifications, and then seamlessly separate the merged repositories.  With appropriate handling of cross dependencies that might have arisen.
+
+
+=== How can I do this?  ===
+==== Can I do this with git? ====
+
+At a Portland hacker dinner I once sat next to Linus,  and discussed this. His first reaction was "you probably don't need this".  I explained the arbitrary subsets, and he said "yes, you do want this". His next reaction was that the fundamental git  internals might be capable of doing this, but that the porcelain was not.
+
+That was many years ago.   I have not gotten around to looking at git internals.
+
+Every few years some smart-aleck tells me  I am an idiot, and of course it can be done with git.
+
+... git sparse-checkout ...  AFAICT this just involves populating the working directly sparsely
+
+... [[Merge repositories https://techtldr.com/git-merg-two-or-more-repositories-and-keeping-history]] ... "The process took about 30 minutes for 5 repos.". [[NISM?]]
+==== Can I do this with hg/bzr/your favorite DVCS? ====
+Not as far as I know, but I'm always hopeful.
+
+I had great hopes for bzr,  good indications, but bzr  is essentially obsolete
+
+==== YES! I have done this with CVS and RCS ====
+Annoyingly, I have been able to do  almost exactly this with pre-DVCS  version control systems like CVS and RCS.
+Since their  history is per file, and can live adjacent to the files in their directories ( e.g. in a CVS or RCS  subdirectory per directory),
+You can extract arbitrary subtrees and still have all of the history for the files in those  subtrees.
+
+(not quite as happy when objects get moved around between subtrees.  but still works.)
+
+In an NFS environment you can then link to share the CVS or RCS history directories. 
+But that's sharing a repository, not cloning and merging a repository.
+Well, actually, sharing the history of  the files in a directory.
+With RCS you can actually link the ,v files,  but this has problems.
+
+I had even set up so that different projects can have different histories, but still check in/out to each other.
+First, by (sym)linking  As above.
+Second, by having  different flavors of CVS.1, CVS.2, etc.
+(Yes,  I added that extension to RCS years ago.)
+
+Indeed,  nowadays everything I do is git.  But my BKM to support  files shared between two distinct git repos is to have RCS directories that can be pivoted.  git repo 1, file  also checked into RCS. git repo2  text file out of the link RCS repo, and does its own git version control.   ugly, but it shares the files, although it doesn't really share the history.
+
+But this is not DVCS.
+
+It sucks that something I was able to do in the previous century still cannot be done  AFAIK with a modern DVCS.
+
+And furthermore ...  it actually sucks  that I started providing DVCS like abilities to do this years ago. Essentially, doing meaningful merges of RCS files,  renumbering when independent paths of development overlapping version numbers but not actual code.  But I abandoned this when git happened
+
+=== Why this rant in HFIM-BS ? ===
+
+obviously because I got pissed off.
+
+quite possibly it should not be in HFIM-BS.
+
+except...  HFIM  deals with information management.  and this is definitely BS :-)
+
+I assume that all information management systems need version control.
+
+and unless you are lucky enough to live in a fully connected network environment available 24/7 that is never down, you have to solve the problems that DVCS addresses.
+
+I am not that lucky.  and I don't think I ever want to be that lucky. I still have hope  that I might one day live on the moon. 
+Full fast connection does not scale  into outer space.
+
+But all DVCS tools,  AFAIK,  of this implicit assumption that the state they manage any repo  is all of the peace. You get it all or nothing.  
+or rather you take responsibility for it all or nothing.   
+you may not want to look at some parts, but you get their history anyway.
+
+A less pissed off discussion of such issues
+may reside in [[Version Control and History for HFIM]]
+
+=== See also ===
+
+* [[Version Control and History for HFIM]]
