@@ -9,7 +9,7 @@ So this topic also amounts to being able to have arbitrary and ad hoc submodules
 e.g. if I have an arbitrary tree of library source code
 (this is a somewhat reduced view of my personal source code tree).
 
-<code>
+ <nowiki>
 src
  +------- libag
  |	  |---- banner
@@ -54,7 +54,7 @@ src
  |	  |---- manage-RCS-sharing
  |	
  +------- wiki-hacking
-</code>
+</nowiki>
 
 ===  Arbitrary Subsetting ===
 
