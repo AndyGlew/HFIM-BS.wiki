@@ -1,4 +1,4 @@
-== TOCs are Good / TOC Work not so good == 
+== TOCs are Good / TOC Maintenance is Not So Good == 
 It is good for a wiki to have a Table Of Contents (TOC). A tree structured organization of content.
 
 Such TOC's are convenient for readers.  In particular for readers who want to study all or at least a large part of the content.
