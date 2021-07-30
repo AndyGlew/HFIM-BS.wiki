@@ -12,5 +12,6 @@ and expect to be often wrong -  although I hope that the exercise may lead to st
 === Catch-All for Generic HFIM stuff ===
 
 * [[BKM: Pinning Stuff to Top or Bottom of Sorted Lists]]
+* [[Automatic Wiki TOC with Manual Override]]
 * [[WISH: Short List Followed by Expanded List]]
 * [[WANT: Train Bad and Contrast, not just Good]]
