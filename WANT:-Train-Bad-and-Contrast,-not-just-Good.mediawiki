@@ -3,7 +3,7 @@ https://github.com/AndyGlew/manx-UI--Speech/wiki/WANT:-Train-Bad-and-Contrast,-n
 
 Although I first  created a wiki link 
 to the unwritten wiki page topic
-here in the [[HFIM/BS wiki https://github.com/AndyGlew/HFIM-BS/wiki]]
+here in the [https://github.com/AndyGlew/HFIM-BS/wiki HFIM-BS/wiki]
 it actually is more appropriate to  place it in the
-[[manx-UI--Speech/wiki https://github.com/AndyGlew/manx-UI--Speech/wiki/WANT:-Train-Bad-and-Contrast,-not-just-Good]]
+[[https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki]
 
