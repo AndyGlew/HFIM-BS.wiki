@@ -5,5 +5,5 @@ Although I first  created a wiki link
 to the unwritten wiki page topic
 here in the [https://github.com/AndyGlew/HFIM-BS/wiki HFIM-BS/wiki]
 it actually is more appropriate to  place it in the
-[[https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki]
+[https://github.com/AndyGlew/manx-UI--Speech/wiki manx-UI--Speech/wiki]
 
