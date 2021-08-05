@@ -6,7 +6,8 @@ It should be possible to give such objects any name that might reasonably be giv
 For example 
 * Many wiki pages pose and answer questions like [[Should question mark be allowed in an object title? A: yes!]]
 * Common terminology should be supported, such as [[A/B testing]].
-* Mathematical notation....
+* Mathematical notation [[A+B=C should be OK in a page title]]
+* [[Yes: colons should be allowed in Page Titles]]
 
 
 === name to URL transformations should be complete-> and reversible <-> ===
