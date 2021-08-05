@@ -32,5 +32,5 @@ However, because they are being put in separate repo+wikis, short relative name 
 At least not on GitHub.
 At least not for many of the wiki syntax is supported by GitHub, which do not understand the notion of
 having a compact wiki style link outside of thee current wiki.
-( ironically, HTML links support relative <A href="..">hh</A>)
+The underlying HTML links support relative links <A href="../../SW-HW-notes-and-reviews/wiki">../../SW-HW-notes-and-reviews/wiki</A>.
 
