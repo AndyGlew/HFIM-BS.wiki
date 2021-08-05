@@ -1,0 +1,44 @@
+Title entered
+<code>
+Special characters in page name: comma , period . slash / backslash \ lt < gt > question mark ? exclamation mark ! colon : semicolon ; quote ' " braces {} brackets [] parens () pipe | plus + minus - underscore _ backtick ` tilde ~ at @ sharp # dollar sign $ percent sign % caret ^ ampersand & asterisk *
+</code>
+
+Title in URL
+<code>
+Special-characters-in-page-name%3A-comma-%2C-period-.-slash---backslash-%5C-lt---gt---question-mark-%3F-exclamation-mark-%21-colon-%3A-semicolon-%3B-quote-%27-"-braces-%7B%7D-brackets-%5B%5D-parens-%28%29-pipe-%7C-plus---minus---underscore-_-backtick-%60-tilde-~-at-%40-sharp-%23-dollar-sign-%24-percent-sign-%25-caret-%5E-ampersand-%26-asterisk-%2A
+</code>
+
+
+Title displayed
+<code>
+Special characters in page name: comma , period . slash backslash \ lt gt question mark ? exclamation mark ! colon : semicolon ; quote ' " braces {} brackets [] parens () pipe | plus minus underscore _ backtick ` tilde ~ at @ sharp # dollar sign $ percent sign % caret ^ ampersand & asterisk *
+</code>
+
+Title that can be edited
+<code>
+Special characters in page name: comma , period . slash   backslash \ lt   gt   question mark ? exclamation mark ! colon : semicolon ; quote ' " braces {} brackets [] parens () pipe | plus   minus   underscore _ backtick ` tilde ~ at @ sharp # dollar sign $ percent sign % caret ^ ampersand & asterisk *
+</code>
+---
+
+Many special symbols that are not wanted in the URL syntax are encoded, e.g. colon : becomes %3A. This encoding can be reversed.
+
+However, many symbols are not transformed reversibly:
+
+All blanks are transformed into hyphen "-".  As are all hyphens.  
+
+Other characters not handled include
+* slash /
+* lt gt < >
+* plus +
+
+So much for creating pagenames that are questions, or which contain UNIX pathnames or Some common mathematical operations.
+
+[[DESIGN PRINCIPLE]]: All string transformations applied to restrict syntax in targets like URLs should be reversible.
+
+THIS IS NOT ROCKET SCIENCE !!!
+
+(Although ... doing it incorrectly is a common source of security bugs. 
+Which is probably why such arbitrary restrictions occur so often.)
+
+
+
