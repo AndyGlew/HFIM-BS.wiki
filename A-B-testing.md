@@ -1,6 +1,10 @@
 Unfortunately, this GitHub wiki maps the original wiki link `[[A/B testing]]` --> URL `A-B-testing` --> page name `A B testing`.
 I.e. not reversible.
 
+---
+
+TBD: refactor if I ever need a page on `A/B testing` in this HFIM-BS wiki.
+
 --- 
 
 See [[Object-names-should-support-all-characters-and-symbols]]
