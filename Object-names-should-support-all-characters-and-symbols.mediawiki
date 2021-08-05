@@ -27,7 +27,7 @@ Although it would be nice if all LHS could be enumerated for any given RHS.
 
 === GitHub wiki name handling falls short ===
 
-[[tag:UXN]]
+[[tag:#UXN]]
 
 Unfortunately, some wikis do not support this.
 Unfortunately, the GitHub wiki that I am writing this does not support this.
@@ -45,7 +45,7 @@ Special characters in page name: comma , period . slash / backslash \ lt < gt > 
 
 === Look-alike fakery not good ===
 
-[[tag:UXN]]
+[[tag:#UXN]]
 
 Some web.posts suggest using Unicode characters that have the same visual appearance as a character that is lost in the name-->URL transformation.
 E.g. a true unicode hyphen instead of the standard ASCI minus hyphen that this wiki converts to space when going from URL-->name.
