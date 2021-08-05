@@ -1,6 +1,8 @@
-Original wiki link `[[A/B testing]]` --> URL `A-B-testing` --> page name `A B testing`.
+Unfortunately, this GitHub wiki maps the original wiki link `[[A/B testing]]` --> URL `A-B-testing` --> page name `A B testing`.
 I.e. not reversible.
+
 --- 
+
 See [[Object-names-should-support-all-characters-and-symbols]]
 
 [[tag:#UXN]] Fortunately this GitHub wiki supports question mark and colon many other characters in wiki page names.
