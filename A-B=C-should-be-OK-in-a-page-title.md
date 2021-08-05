@@ -1,5 +1,5 @@
 Unfortunately, this GitHub wiki maps character + name in user link `[[A+B=C]]` to `A-B%3DC` in page URL,
-and then to `A B=C` in actual page title.  I.e. the transformation is not reversible. 
+and then to `A B=C` in actual page title.  I.e. the transformation is not reversible, and the page title produced is misleading. 
 
 ---
 
