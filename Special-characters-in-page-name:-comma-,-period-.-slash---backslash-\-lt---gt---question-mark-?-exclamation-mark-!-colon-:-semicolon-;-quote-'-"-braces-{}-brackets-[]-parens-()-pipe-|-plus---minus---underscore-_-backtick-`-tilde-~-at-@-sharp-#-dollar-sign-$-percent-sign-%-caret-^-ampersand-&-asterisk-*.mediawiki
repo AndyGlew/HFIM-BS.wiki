@@ -41,5 +41,20 @@ THIS IS NOT ROCKET SCIENCE !!!
 (Although ... doing it incorrectly is a common source of security bugs. 
 Which is probably why such arbitrary restrictions occur so often.)
 
+---
 
 
+BTW, I found it necessary to fall back on raw HTML `<A href=...>...</A>` syntax to create links to this page.
+It was very hard, if not impossible, to use Mediawiki or Markdown wiki link syntax.
+
+God help you if your wiki does not allow escaping to `<A href=...>...</A>` syntax.
+
+<A href="https://github.com/AndyGlew/HFIM-BS/wiki/Special-characters-in-page-name:-comma-,-period-.-slash---backslash-%5C-lt---gt---question-mark-%3F-exclamation-mark-!-colon-:-semicolon-;-quote-'-%22-braces-%7B%7D-brackets-%5B%5D-parens-()-pipe-%7C-plus---minus---underscore-_-backtick-%60-tilde-~-at-@-sharp-%23-dollar-sign-$-percent-sign-%25-caret-%5E-ampersand-&-asterisk-*">
+Special characters in page name: comma , period . slash / backslash \ lt < gt > question mark ? exclamation mark ! colon : semicolon ; quote ' " braces {} brackets [] parens () pipe | plus + minus   underscore _ backtick ` tilde ~ at @ sharp # dollar sign $ percent sign % caret ^ ampersand & asterisk *
+</A>
+
+<pre>
+<A href="https://github.com/AndyGlew/HFIM-BS/wiki/Special-characters-in-page-name:-comma-,-period-.-slash---backslash-%5C-lt---gt---question-mark-%3F-exclamation-mark-!-colon-:-semicolon-;-quote-'-%22-braces-%7B%7D-brackets-%5B%5D-parens-()-pipe-%7C-plus---minus---underscore-_-backtick-%60-tilde-~-at-@-sharp-%23-dollar-sign-$-percent-sign-%25-caret-%5E-ampersand-&-asterisk-*">
+Special characters in page name: comma , period . slash / backslash \ lt < gt > question mark ? exclamation mark ! colon : semicolon ; quote ' " braces {} brackets [] parens () pipe | plus + minus   underscore _ backtick ` tilde ~ at @ sharp # dollar sign $ percent sign % caret ^ ampersand & asterisk *
+</A>
+</pre>
