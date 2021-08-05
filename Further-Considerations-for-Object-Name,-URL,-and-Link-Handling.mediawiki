@@ -1,0 +1,80 @@
+First: [[Object names should support all characters and symbols]]
+
+The transformation 
+from wiki link `[[page name]]`
+--to--> URL part `page-name`
+--to--> displayed `page name`
+should be a round trip, i.e. reversible.
+
+For example, this GitHub wiki converts characters like colon ":" to %3A, which is reversible.
+But unfortunately it converts blank spaces and also "<>+" to "-", which are not reversible.
+
+This is bad. The mapping should be reversible.
+
+== Except possibly for user specified transformations ==
+Such as 
+capitalization `[[page name]]` to equivalent `[[Page Name]]` or displayed `Page Name`.
+Similarly, pluralization, and the many [[slight tweaks mapping `[[wiki link syntax]]` to 1standard page name`]].
+
+== Transformations like %encoding are OK but unfortunate ==
+
+Transformations such as [%-encoding](https://en.wikipedia.org/wiki/Percent-encoding)
+which map special characters such as colon ":" to %3A
+reduce the readability of URLs.
+
+=== Why does URL readability matter? ===
+
+Because people quite often look at a URL, 
+whether in browser address bar or as captured by "copy link",
+and want to know what they are looking at.
+
+Because sometimes you copy/paste a link from address bar or "copy link"
+into your wiki
+and want to use `[[wiki notation]]` rather than `https://ugly/URL/notation`
+with minimal editing.
+
+Sometimes you want to paste a URL from your own wiki
+and have it appear as a nice `[[wiki link]]`.
+It can be a pain to have to manually edit all of the %-encodings. "Is %3A colon, or maybe %3B?"
+
+Sometimes from other wikis or web.sites.
+Them making things readable supports our life easier.
+
+Heck: if you don't care about URL readability, 
+then why not simply map every character to its hex code?
+That's fully reversible - just not very human friendly 
+if your human users ever look at URLs.
+A stateless function in your wiki rendering engine can do this mapping.
+
+(The next step, having the URL contain a UID that is essentially a number,
+requires state to perform the lookup.)
+
+=== Transformations More Readable than %-Encoding ===
+
+First, what characters are allowed in your URLs? RFC 3986 is more liberal than many implementations:
+
+Unreserved characters are A-Za-z0-9-_.~, and the RFC permits them almost anywhere.
+
+Reserved characters are !#$&'()*+,/:;=?@[]
+and the RFC notes that the *sometimes* have special meanings in certain contexts of parts or a URI/URL.
+E.g. question mark and ampersand may be used to separate page-name?query-start&queries.
+But if your wiki does not use query strings, then you can use ?& without further encoding them.
+E.g. <<In the "query" component of a URI (the part after a ? character), for example, / is still considered a reserved character but it normally has no reserved purpose, unless a particular URI scheme says otherwise. The character does not need to be percent-encoded when it has no reserved purpose.>>
+
+Q: does the webserver running your wiki layer ?& query strings on top of your wiki URL syntax?
+
+The RFC sayst that other characters in a URI must be percent encoded.
+
+Aside: it would be good if the wiki could take the page name part of a URL like `wiki%3Alink%3F`
+and make it appear as a nice wiki link `[[wiki:link?]]`.
+Either in rendering, or as an edit function.
+Such an edit function might be provided for "foreign" URL syntax.
+
+
+
+
+
+
+Special-characters-in-page-name%3A-comma-%2C-period-.-slash---backslash-%5C-lt---gt---question-mark-%3F-exclamation-mark-%21-colon-%3A-semicolon-%3B-quote-%27-"-braces-%7B%7D-brackets-%5B%5D-parens-%28%29-pipe-%7C-plus---minus---underscore-_-backtick-%60-tilde-~-at-%40-sharp-%23-dollar-sign-%24-percent-sign-%25-caret-%5E-ampersand-%26-asterisk-%2A
+
+
