@@ -1,7 +1,6 @@
 == Why [[Product Comments]]? ==
 
 Some of what I write may take the form of [[Product Comments]]. 
-Which as I explained below I will also call [[UXN]] (User Experience Notes),  particularly as a tag.
 
 This applies to both HFIM-BS and many other areas.
 (See [[Topic Wikis need Shared Boilerplate]] --  which is in itself a [[special case HFIM-BS topic|Hierachy, Dag, and Subsettable]].)
@@ -15,6 +14,12 @@ for example:
 * I write it up
 
 This wiki page  may collect, as a catchall, and organize such [[Product Comments]].
+Some I may try to tag as explained below I will also call [[UXN]] (User Experience Notes),  particularly as a tag.
+But I am also creating a companion wiki+repo, for more detailed notes and investigations
+that would clutter up including this HFIM-BS wiki
+https://github.com/AndyGlew/SW-HW-notes-and-reviews/wiki.
+
+(BTW, [[Hierarchical folders and subfolders within a wiki would be better than separate wikis]].)
 
 == ISO Acronym/Tag for Product Comment ==
 
