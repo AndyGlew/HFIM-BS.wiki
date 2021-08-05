@@ -44,7 +44,7 @@ Which is probably why such arbitrary restrictions occur so often.)
 ---
 
 
-BTW, I found it necessary to fall back on raw HTML `<A href=...>...</A>` syntax to create links to this page.
+BTW, I found it necessary to fall back on raw HTML <pre><A href=...>...</A></pre> syntax to create links to this page.
 It was very hard, if not impossible, to use Mediawiki or Markdown wiki link syntax.
 
 God help you if your wiki does not allow escaping to `<A href=...>...</A>` syntax.
