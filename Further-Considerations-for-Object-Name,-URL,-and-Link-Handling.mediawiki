@@ -22,23 +22,7 @@ Transformations such as [%-encoding](https://en.wikipedia.org/wiki/Percent-encod
 which map special characters such as colon ":" to %3A
 reduce the readability of URLs.
 
-=== Why does URL readability matter? ===
-
-Because people quite often look at a URL, 
-whether in browser address bar or as captured by "copy link",
-and want to know what they are looking at.
-
-Because sometimes you copy/paste a link from address bar or "copy link"
-into your wiki
-and want to use `[[wiki notation]]` rather than `https://ugly/URL/notation`
-with minimal editing.
-
-Sometimes you want to paste a URL from your own wiki
-and have it appear as a nice `[[wiki link]]`.
-It can be a pain to have to manually edit all of the %-encodings. "Is %3A colon, or maybe %3B?"
-
-Sometimes from other wikis or web.sites.
-Them making things readable supports our life easier.
+=== [[Why does URL readability matter?]] ===
 
 Heck: if you don't care about URL readability, 
 then why not simply map every character to its hex code?
