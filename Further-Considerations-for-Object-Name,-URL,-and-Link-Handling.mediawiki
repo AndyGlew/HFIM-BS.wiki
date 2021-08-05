@@ -51,29 +51,53 @@ requires state to perform the lookup.)
 
 === Transformations More Readable than %-Encoding ===
 
-First, what characters are allowed in your URLs? RFC 3986 is more liberal than many implementations:
+First, what characters are allowed in your URLs? 
+Implementations may require specially encoding characters that RFCs such as RFC 3986 do not require.
 
-Unreserved characters are A-Za-z0-9-_.~, and the RFC permits them almost anywhere.
-
+Unreserved characters are A-Za-z0-9-_.~ and the RFC permits them almost anywhere,
 Reserved characters are !#$&'()*+,/:;=?@[]
 and the RFC notes that the *sometimes* have special meanings in certain contexts of parts or a URI/URL.
-E.g. question mark and ampersand may be used to separate page-name?query-start&queries.
-But if your wiki does not use query strings, then you can use ?& without further encoding them.
-E.g. <<In the "query" component of a URI (the part after a ? character), for example, / is still considered a reserved character but it normally has no reserved purpose, unless a particular URI scheme says otherwise. The character does not need to be percent-encoded when it has no reserved purpose.>>
+But sometimes they do not.
+The RFC says that other characters in a URI must be percent encoded.
+
+Many implementations encode unreserved characters -._~	and many of the reserved characters...
+and are often inconsistent about others.  Newline and space nearly always need special encodings.
 
 Q: does the webserver running your wiki layer ?& query strings on top of your wiki URL syntax?
 
-The RFC sayst that other characters in a URI must be percent encoded.
+If you don't want to %-encode everything, you might consider
 
-Aside: it would be good if the wiki could take the page name part of a URL like `wiki%3Alink%3F`
+* Mapping space to underscore _.
+** But this requires mapping _ to something else, double underscore? 
+** Obscuring underscore would be unfortunate for a programming website that uses Snake_Case instead of CamerlCase
+* Using one the available characters as an "escape next character" symbol
+** the way backslash is used in C strings
+** unfortunately backslash must be %-encoded per RFC 3986
+** possibly single quiote/tick, giving ''->', `_->_, and so on
+** %encoding the rest
+* Sadly, RFC 3986 requires that % alwasy be %-encoded as %25
+** even though there would be no ambiguity if %%->%, and %non-digit mapped to % followed by that digit
+
+== Transforming Pasted URLs ==
+Now, in most wikis I am familiar with,
+if you paste a %encoded URL you must manually edit it to make it human readable.
+
+It would be good if the wiki could take the page name part of a URL like `wiki%3Alink%3F`
 and make it appear as a nice wiki link `[[wiki:link?]]`.
 Either in rendering, or as an edit function.
 Such an edit function might be provided for "foreign" URL syntax.
 
+Similarly, some wiki link syntax so that `[[wiki%3Alink%3F]]` maps to pafec `wiki%3Alink%3F` just like `[[wiki:link?]]`.
+
+== [[This isn't just about Wiki]]  ==
+
+Although the discussion above and nearby often talks about "wiki page names",
+it's not just about wikis.
+It is relevant to any HFIM system that uses textual names,
+whether for tags, labels, etc.
 
 
-
-
+== See Also ==
 
 Special-characters-in-page-name%3A-comma-%2C-period-.-slash---backslash-%5C-lt---gt---question-mark-%3F-exclamation-mark-%21-colon-%3A-semicolon-%3B-quote-%27-"-braces-%7B%7D-brackets-%5B%5D-parens-%28%29-pipe-%7C-plus---minus---underscore-_-backtick-%60-tilde-~-at-%40-sharp-%23-dollar-sign-%24-percent-sign-%25-caret-%5E-ampersand-%26-asterisk-%2A
 
