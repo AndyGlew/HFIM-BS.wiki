@@ -31,6 +31,9 @@ It should be possible to have short relative links between these detailed and ab
 However, because they are being put in separate repo+wikis, short relative name cannot be used. 
 At least not on GitHub.
 At least not for many of the wiki syntax is supported by GitHub, which do not understand the notion of
-having a compact wiki style link outside of thee current wiki.
+having a compact wiki style link outside of the current wiki.
 The underlying HTML links support relative links <A href="../../SW-HW-notes-and-reviews/wiki">../../SW-HW-notes-and-reviews/wiki</A>.
+Some wiki/markdown syntaxes allow HTML links, to be used, but many do not.
+And even here, You can't use the natural syntax ../sibling, for such "sibling" wikis
+-- Must instead traverse ../.. to the grandparent, So that what should be a sibling looks more like am uncle or aunt. 
 
