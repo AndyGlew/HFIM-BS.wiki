@@ -7,7 +7,10 @@ Some wikis have support for that.
 Ideally, that support might look like [long-name1],  a different [long-name2] and elsewhere again [long-name1],  where the tool would take responsibility for allocating the footnote number.
 </UL>
 <UL>
-Ideally, that support might look like [1],  a different [2] and elsewhere again [1],  where the tool would take responsibility for allocating the footnote number.
+Ideally, that support might look like [1],  a different [2] and elsewhere again [1],  where the tool would take responsibility for allocating the footnote number.<br/>
+⋮ <br/>
+⋮ and somewhere below <br/>
+⋮ <br/>
 Notes<br/>
 * [1] - long-name1 - ...<br/>
 * [2] - long-name2 - ...
