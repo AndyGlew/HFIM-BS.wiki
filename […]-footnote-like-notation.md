@@ -1,11 +1,18 @@
+==  Marking Footnotes and Endnotes ¹²*†[1][2][*][**]... ==
 We are all familiar with using symbols like  asterisks and daggers and  numbers to refer to footnotes and endnotes.
 Possibly  super scripted,  possibly enclosed like [*], [1].  referring to footnotes and endnotes and other reference sections.
 
-Some wikis have support for that.  
+== Some wikis support  footnote and endnote links ==
 
+Some wikis have support for footnotes and endnotes. 
+
+If you think about it, footnotes and endnotes are just links with a level of indirection:  instead of linking directly to an external object,   the link inline links to a more detailed description which itself may link somewhere else.
+
+Input text  might look like:
 <UL>
 Ideally, that support might look like [long-name1],  a different [long-name2] and elsewhere again [long-name1],  where the tool would take responsibility for allocating the footnote number.
 </UL>
+Producing
 <UL>
 Ideally, that support might look like [1],  a different [2] and elsewhere again [1],  where the tool would take responsibility for allocating the footnote number.<br/>
 ⋮ <br/>
@@ -15,6 +22,13 @@ Notes<br/>
 * [1] - long-name1 - ...<br/>
 * [2] - long-name2 - ...
 </UL>
+
+where the notes section might be produced at the bottom of the current page,
+at the bottom of the cold section in a long page,
+or potentially in a completely different  automatically generated page 
+--  allowing it to be shared between multiple source pages.
+
+---
 
 And we  of the general notation for links that don't get indirect into such a local section, 
 `[[target|display]]` as in  MediaWiki, or similar.
