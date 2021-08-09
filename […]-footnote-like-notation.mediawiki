@@ -1,9 +1,11 @@
-== BRIEF ==
+== BRIEF: […] → there's an "anonymous" link here ==
 
 I am  trying out a new (to me)  convention of using […] as a marker to links that  have the same display name even though they go to different targets, like target1[…] and target2[…].
 
 For when you  can't find nice text to distinguish at the origin of the links to target1 and target2. 
 And when you don't want the hassle or the distraction  by creating unique display text.
+
+Essentially, […] is an "anonymous" display name,  saying that there is a link here, but that it was not convenient or ugly to try to identify words in the source text to click on.
 
 ==  DETAILS ==
 
@@ -47,7 +49,7 @@ But it is a pain to have to choose meaningful display names for such " directly 
 * It is confusing to have  multiple different targets have the same short dsiplay name, [target1|*] [target2|*]  both displaying as [*].
 **  particularly  given the convention mentioned at the top of using things like [*] to refer to footnotes
 
-=== […] → "Anonymous"  display name for multiple different targets ===
+=== […] → "Anonymous" display name for multiple different targets ===
 
 Hence, for this wiki I'm going to start using […]  as an anonymous display name.   a display name that might be reused arbitrarily  often for arbitrarily different targets.
 
