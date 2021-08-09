@@ -1,4 +1,4 @@
-== BRIEF: […] → there's an "anonymous" link here ==
+== Brief: […] → there's an "anonymous" link here ==
 
 I am  trying out a new (to me)  convention of using […] as a marker to links that  have the same display name even though they go to different targets, like target1[…] and target2[…].
 
