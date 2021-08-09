@@ -78,7 +78,7 @@ and sometimes hard to see.
  
 Next I then tried  [↗] northeast arrow.  but it is really ugly  in some configurations, not really an arrow, but  a blue box with a diagonal white arrow inside it.  rather destroys a point of trying to be nonintrusive.
 
-==== Why not ASCCI? e.g. [qv] or <SUP>q.v.</SUP> or <SUP>qv</SUP> ====
+==== Why not ASCII? e.g. [qv] or <SUP>q.v.</SUP> or <SUP>qv</SUP> ====
 
 I really wish I could find a nice notation for this in conventional ASCII.
 I tried [*>],  but this GitHub wiki  does not handle >  in page titles. 
@@ -95,7 +95,9 @@ https://writingcenter.unc.edu/tips-and-tools/latin-terms-and-abbreviations</DT>
 Since there is always the possibility that the reader won’t be able to find the information cited by q.v., it’s better to use a simple English phrase such as “for more on this topic, see pages 72-3” or “a detailed definition appears on page 16.” Such phrases are immediately comprehensible to the reader (who may not even know what q.v. means) and remove any ambiguity about where additional information is located.</DD>
 </DL>
 
-[qv]  would be almost perfect, and provides a nice bit of Latin class ...  but is is unfamiliar to most,  and can be confused with [named] [links] and [JCNP]  bibliographic references, etc.
+[qv]  would be almost perfect, and provides a nice bit of Latin class ... but is is unfamiliar to most,  and can be confused with [named] [links] and [JCNP]  bibliographic references, etc.
+
+Some have  extrapolated "quod vide (qv)" to "quod Google", but that strains Latin grammar, as would "quod wiki (qw)".
 
 
 ---
