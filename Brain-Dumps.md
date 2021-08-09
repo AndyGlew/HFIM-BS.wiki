@@ -44,7 +44,7 @@ Tags need paths.  but the user should not have to specify every path element eve
 IMHO the user might just say "tag good", and  then be  given the opportunity to specify a path.
 [[* specifying versus choosing]]
 
-like good\status == status/good [[* big versus little endian path notation]]
+like good\status == status/good [* big versus little endian path notation]
 
 but good may be on other paths, like good\adjective\english
 
