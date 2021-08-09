@@ -42,18 +42,11 @@ my wants: [[tags need paths]].
 Tags need paths.  but the user should not have to specify every path element every time he specifies a tag.
 
 IMHO the user might just say "tag good", and  then be  given the opportunity to specify a path.
-[[* specifying versus choosing]]
+[[specifying versus choosing|*]]
 
-like good\status == status/good [* big versus little endian path notation]
+like good\status == status/good [[big versus little endian path notation|*]
 
 but good may be on other paths, like good\adjective\english
 
 and any particular use of the tag like good might be on some but not all of the paths  associated with that tag.
-
-
-
-
-
-
-
 
