@@ -13,7 +13,7 @@ Essentially, […] is an "anonymous" display name,  saying that there is a link 
 We are all familiar with using symbols like  asterisks and daggers and  numbers to refer to footnotes and endnotes.
 Possibly  super scripted,  possibly enclosed like [*], [1].  referring to footnotes and endnotes and other reference sections.
 
-== Some wikis support  footnote and endnote links ==
+=== Some wikis support  footnote and endnote links ===
 
 Some wikis have support for footnotes and endnotes. 
 
