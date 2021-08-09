@@ -13,7 +13,7 @@ With the intention of  cleaning it up later.
 
 In fact, many of my pages so far are actually something like a brain dump, although I was always intending to  make them tight on a specific  topic. Perhaps I should go back and tag them as [[tag:#brain-dump]]
 
-==  braindump on tagging for braindumps  and other status ==
+==  braindump on tagging for braindumps  and other status
 
 I said above "perhaps I should go back and tag them [some existing pages]  as  ..."
 * [[tag:#brain-dump]]
