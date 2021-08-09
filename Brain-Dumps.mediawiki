@@ -53,5 +53,5 @@ and any particular use of the tag like good might be on some but not all of the 
 ---
 
 See also 
-* [[[↗] footnote like notation]]
+* [[[⭎] footnote like notation]]
 * [[big endian versus little endian path notation]]
