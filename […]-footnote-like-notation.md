@@ -3,7 +3,13 @@ Possibly  super scripted,  possibly enclosed like [*], [1].  referring to footno
 
 Some wikis have support for that.  
 
-Ideally, that support might look like [long-name],  and elsewhere again [long-name],  where the tool would take responsibility for allocating the footnote number.
+Ideally, that support might look like [long-name1],  a different [long-name2] and elsewhere again [long-name1],  where the tool would take responsibility for allocating the footnote number.
+
+<UL>
+Notes
+* [1] - long-name1 - ...
+* [2] - long-name2 - ...
+</UL>
 
 And we  of the general notation for links that don't get indirect into such a local section, 
 `[[target|display]]` as in  MediaWiki, or similar.
