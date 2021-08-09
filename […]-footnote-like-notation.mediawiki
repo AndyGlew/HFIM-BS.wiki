@@ -1,11 +1,11 @@
-== Brief: […] → there's an "anonymous" link here ==
+== Brief: [↗] means there's an "anonymous" link here,  up and out of this document ==
 
-I am  trying out a new (to me)  convention of using […] as a marker to links that  have the same display name even though they go to different targets, like target1[…] and target2[…].
+I am  trying out a new (to me)  convention of using [↗] as a marker to links that  have the same display name even though they go to different targets, like target1[↗] and target2[↗].
 
 For when you  can't find nice text to distinguish at the origin of the links to target1 and target2. 
 And when you don't want the hassle or the distraction  by creating unique display text.
 
-Essentially, […] is an "anonymous" display name,  saying that there is a link here, but that it was not convenient or ugly to try to identify words in the source text to click on.
+Essentially, [↗] is an "anonymous" display name,  saying that there is a link here, but that it was not convenient or ugly to try to identify words in the source text to click on.
 
 ==  DETAILS ==
 
@@ -41,7 +41,7 @@ or potentially in a completely different  automatically generated page
 
 === General [target|display] links ===
 
-And we  of the general notation for links that don't get indirect into such a local section, 
+And we have the general notation for links that don't get indirect into such a local section, 
 `[[target|display]]` as in  MediaWiki, or similar.
 
 But it is a pain to have to choose meaningful display names for such " directly out of the page links.
@@ -49,22 +49,28 @@ But it is a pain to have to choose meaningful display names for such " directly 
 * It is confusing to have  multiple different targets have the same short dsiplay name, [target1|*] [target2|*]  both displaying as [*].
 **  particularly  given the convention mentioned at the top of using things like [*] to refer to footnotes
 
-=== […] → "Anonymous" display name for multiple different targets ===
+=== [↗] → "Anonymous" display name for multiple different targets ===
 
-Hence, for this wiki I'm going to start using […]  as an anonymous display name.   a display name that might be reused arbitrarily  often for arbitrarily different targets.
+Hence, for this wiki I'm going to start using [↗]  as an anonymous display name.   
+A display name that might be reused arbitrarily  often for arbitrarily different targets.
 
 It's not really different than using [*]  anonymous directly  out of page links,  but it's just an attempt to avoid colliding with a well-known convention.
 
-The character […] in is "Unicode horizontal Ellipsis U+2026".
+The character [↗] in  Unicode NORTH EAST ARROW.
 
-I am sure that eventually I will regret using it, probably because some wiki system will not field handle unicode.
+Consider it as "linking up and out of here",  i.e. out of this document.
 
-a more  important reason to regret using horizontal ellipsis  is that although it's not universal,  horizontal ellipsis  is often used as an indication of  hidden content in the current page.   if that is a problem I might use
-* […] HORIZONTAL ellipses
+I am sure that eventually I will regret using it, probably because some wiki system will not handle unicode.
+
+Other alternatives considered:
+* […] Horizontal ellipsis
 * [⋮] Vertical  ellipsis
 * [⋰] Up Right ellipsis
 * [⋱] Down Right diagonal ellipsis
-or possibly some funky dotted arrow
+* [⭎] Short Slanted Up Arrow
+
+In fact […]  horizontal ellipsis was the first mark I tried.  I switched to [↗] northeast arrow  because the horizontal ellipsis was  somewhat confusing, and  was insufficiently visible in some situations.
+
 
 NOTE:  this is more a local wiki mechanics page (TBD: move)
 although it is possibly some value to HFIM.
