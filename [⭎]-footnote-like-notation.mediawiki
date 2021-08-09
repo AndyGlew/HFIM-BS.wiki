@@ -60,6 +60,8 @@ The character [⭎] is Unicode SHORT SLANTED NORTH ARROW.
 
 Consider it as "linking up and out of here",  i.e. out of this document.
 
+==== Choosing a marking ====
+
 I am sure that eventually I will regret using it, probably because some wiki system will not handle unicode.
 E.g. I first tried […] Horizontal Ellipsis
 
@@ -76,6 +78,8 @@ and sometimes hard to see.
  
 Next I then tried  [↗] northeast arrow.  but it is really ugly  in some configurations, not really an arrow, but  a blue box with a diagonal white arrow inside it.  rather destroys a point of trying to be nonintrusive.
 
+==== Why not ASCCI? e.g. [qv] or <SUP>q.v.</SUP> or <SUP>qv</SUP> ====
+
 I really wish I could find a nice notation for this in conventional ASCII.
 I tried [*>],  but this GitHub wiki  does not handle >  in page titles. 
 
@@ -85,12 +89,13 @@ Arguably the best notation would be the traditional [qv].
 <DT>Paraphrasing
 https://writingcenter.unc.edu/tips-and-tools/latin-terms-and-abbreviations</DT>
 <DT>q.v.</DT>
-<DD>The abbreviation q.v. stands for quod vide, which translates literally as “which see,” although in practice it means something more like “for which see elsewhere.” It is used in notes after a word or phrase to indicate that more information can be found about the topic somewhere else in the current work. Because q.v. is generally used in reference books or similar works, page numbers are not included after it. The reader is expected to know how to locate this information without further assistance.<P>
-<I>In the case of a wiki, that  probably mean "click here".</I>
-<P>
+<DD>The abbreviation q.v. stands for quod vide, which translates literally as “which see,” although in practice it means something more like “for which see elsewhere.” It is used in notes after a word or phrase to indicate that more information can be found about the topic somewhere else in the current work. Because q.v. is generally used in reference books or similar works, page numbers are not included after it. The reader is expected to know how to locate this information without further assistance. 
+<I>In a wiki, that means "click here".</I>
 <I>The UNC writing center goes on to say:</I>
 Since there is always the possibility that the reader won’t be able to find the information cited by q.v., it’s better to use a simple English phrase such as “for more on this topic, see pages 72-3” or “a detailed definition appears on page 16.” Such phrases are immediately comprehensible to the reader (who may not even know what q.v. means) and remove any ambiguity about where additional information is located.</DD>
 </DL>
+
+[qv]  would be almost perfect, and provides a nice bit of Latin class ...  but is is unfamiliar to most,  and can be confused with [named] [links] and [JCNP]  bibliographic references, etc.
 
 
 ---
