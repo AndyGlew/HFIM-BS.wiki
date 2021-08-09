@@ -75,7 +75,7 @@ Other alternatives considered:
 
 In fact […]  horizontal ellipsis was the first mark I tried,  but it was a bit confusing with regular ... ellipsis,
 and sometimes hard to see.
- 
+
 Next I then tried  [↗] northeast arrow.  but it is really ugly  in some configurations, not really an arrow, but  a blue box with a diagonal white arrow inside it.  rather destroys a point of trying to be nonintrusive.
 
 ==== Why not ASCII? e.g. [qv] or <SUP>q.v.</SUP> or <SUP>qv</SUP> ====
