@@ -1,0 +1,39 @@
+We are all familiar with using symbols like  asterisks and daggers and  numbers to refer to footnotes and endnotes.
+Possibly  super scripted,  possibly enclosed like [*], [1].  referring to footnotes and endnotes and other reference sections.
+
+Some wikis have support for that.  
+
+Ideally, that support might look like [long-name],  and elsewhere again [long-name],  where the tool would take responsibility for allocating the footnote number.
+
+And we  of the general notation for links that don't get indirect into such a local section, 
+`[[target|display]]` as in  MediaWiki, or similar.
+
+But it is a pain to have to choose meaningful display names for such " directly out of the page links.
+* and we don't always have the option of using a footnote or endnote section, automatic or by hand.
+* It is confusing to have  multiple different targets have the same short dsiplay name, [target1|*] [target2|*]  both displaying as [*].
+**  particularly  given the convention mentioned at the top of using things like [*] to refer to footnotes
+
+ hence, for this wiki I'm going to start using […]  as an anonymoous display name.   a display name that might be reused arbitrarily  often for arbitrarily different targets.
+
+It's not really different than using [*]  anonymous directly  out of page links,  but it's just an attempt to avoid colliding with a well-known convention.
+
+The character […] in "Unicode horizontal Ellipsis U+2026".
+
+I am sure that eventually I will regret using it, probably because some wiki system will not field handle unicode.
+
+a more  important reason to regret using horizontal ellipsis  is that although it's not universal,  horizontal ellipsis  is often used as an indication of  hidden content in the current page.   if that is a problem I might use
+* […] HORIZONTAL ellipses
+* [⋮] Vertical  ellipsis
+* [⋰] Up Right ellipsis
+* [⋱] Down Right diagonal ellipsis
+or possibly some funky dotted arrow
+
+NOTE:  this is more a local wiki mechanics page (TBD: move)
+although it is possibly some value to HFIM.
+I might just have used [*>]  as my directly out indication, but the GitHub wiki does not handle pages with > in their names properly.
+
+
+
+
+
+
