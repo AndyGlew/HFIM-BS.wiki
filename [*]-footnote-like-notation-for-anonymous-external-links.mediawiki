@@ -1,3 +1,7 @@
+Links here: 
+* [*] footnote like notation for anonymous external links
+* [[[*] footnote like notation for anonymous external links]]
+
 == Brief: [⭎] means there's an "anonymous" link here,  up and out of this document ==
 
 I am  trying out a new (to me)  convention of using [⭎] as a marker to links that  have the same display name even though they go to different targets, like target1[⭎] and target2[⭎].
