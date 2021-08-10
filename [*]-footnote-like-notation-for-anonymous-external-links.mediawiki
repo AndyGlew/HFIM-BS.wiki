@@ -1,6 +1,9 @@
 Links here: 
-* [*] footnote like notation for anonymous external links
-* [[[*] footnote like notation for anonymous external links]]
+* [[[⭎] footnote like notation for anonymous external links]]
+** At first I put  candidate  notations using Unicode like […] and [⭎] In the page title, but then I realized that was creating a hassle  when I considered changing the notation.  hence I just put [*]  in the [[page name/title]]
+** [[tag:#extract-this]]: [[want hiding and folding in content -  not just lists,  but also  paragraph heads, sections, and complex diagrams]] 
+** [[tag:#extract-this]]: [[switch between in-paragraph lists (1), (2), ... and  separate paragraph indented lists]]
+
 
 == Brief: [⭎] means there's an "anonymous" link here,  up and out of this document ==
 
