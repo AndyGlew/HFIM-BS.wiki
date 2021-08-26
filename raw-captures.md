@@ -2,6 +2,10 @@ this page for raw captures. see [[#raw capture detail]]
 
 # capture here
 
+Perhaps I should do my Roth captures into a private area, and then move them to a public area. Even I can get embarrassed by how messy they are. Also, some common speech Mr. recognition errors are actually quite rude or could be misconstrued. But it is also fun but this is an example of an HFAIM issue, they need to be able to capture stuff as quickly as possible
+
+—-
+
 Too bad I cannot script an iOS shortcut to input the time and date at the top of such a quick edit Web link. Of course it’s just a simple matter of programming
 
 —-
