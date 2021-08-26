@@ -2,6 +2,10 @@ this page for raw captures. see [[#raw capture detail]]
 
 # capture here
 
+Too bad I cannot script an iOS shortcut to input the time and date at the top of such a quick edit Web link. Of course it’s just a simple matter of programming
+
+—-
+
 this is a quick raw capture. I press the link, it opens up another box, I scroll down to after the [[#capture here]] section heading. Not as fast as I might like, but may be good enough and certainly an improvement
 
 # raw capture detail
