@@ -1,4 +1,4 @@
-== Personal Experiment Managers ==
+== [[Personal Experiment Managers]] ==
 
 I am into [[QS (Quantified Self)]]. 
 Analyzing data is a large part of my job  and my skill set.
