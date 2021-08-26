@@ -1,3 +1,22 @@
+== [[Tags and Labels]] ==
+
+BTW,  from my point of view [[Gmail labels are tags]].
+
+I love tags.  or rather I love the idea of tags.   I love the idea of having independent properties on objects, not just having a single hierarchical pathname.
+
+But I hate tags.  Look at how [[Gmail labels are crap]].
+
+IMHO the  basic problem is that [[tags are low-level]], and we [[need better user interfaces for tags]]
+
+[[Tag/paths/are/necessary but also suck]]
+
+[[Predicates, not Tags]]
+
+[[Hierarchical Folders are part of the UI for tags but not all]]
+
+
+
+
 == Acronym and Tag ==
 
 I brainstorm a lot.  Sometimes my brainstorms are blue sky, far future or unlikely ever to be built. Sometimes they are closer in, more practical. Sometimes both. And sometimes they are just straight bullshit.
