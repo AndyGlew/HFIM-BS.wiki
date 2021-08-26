@@ -2,6 +2,15 @@ this page for raw captures. see [[#raw capture detail]]
 
 # capture here
 
+xxx
+
+amusingly and annoyingly, I had just entered a blurb along the lines of “not having automatic incremental saves is going to be a big obstacle to using this quick capture system”, when my iPhone battery died, and I lost that and a bit of other blurb that I had not saved.
+
+obviously, loss of data is not HFIM, not human friendly.
+
+
+xxxx
+
 Perhaps I should do my raw captures into a private area, and then move them to a public area. Even I can get embarrassed by how messy they are. Also, some common speech Mr. recognition errors are actually quite rude or could be misconstrued. But it is also fun but this is an example of an HFAIM issue, they need to be able to capture stuff as quickly as possible
 
 This shows how it would be desirable to be able to enter a blurb/capture a blur, and then only after the entry decide where it goes. It is bogus to have to decide upfront how sensitive something is, since it is very active capture or composition that may evolve. Of course, capturing into a text editor and then copy pasting accomplishes the same thing, but he’s a hassle unless fully automated. And I have not yet fully automated it
