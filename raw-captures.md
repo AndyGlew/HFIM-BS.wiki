@@ -4,6 +4,10 @@ this page for raw captures. see [[#raw capture detail]]
 
 xxx
 
+it is annoying that when I am dictating using the keyboard dictation interface on my iPhone that I have to press two buttons with a scroll between them in order to save: the “done button“ for the dictation, scroll down and then hit the save button for this Wicki. While I contend that speech recognition can be human friendly, it often requires more crap that is unnecessary when typing
+
+xxx
+
 amusingly and annoyingly, I had just entered a blurb along the lines of “not having automatic incremental saves is going to be a big obstacle to using this quick capture system”, when my iPhone battery died, and I lost that and a bit of other blurb that I had not saved.
 
 obviously, loss of data is not HFIM, not human friendly.
