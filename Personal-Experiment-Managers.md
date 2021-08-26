@@ -1,3 +1,5 @@
+I am into QS (Quantified Self). Analyzing data is a large part of my job and my skill set. So why not apply that skill to improving my health and happiness?
+
 IMHO some of the biggest obstacles to using quantitative self are
 *  lousy user interface, [[non-HFIM]],  or stuff that must be manually recorded
 *  difficulty of fusing data collected in different ways
