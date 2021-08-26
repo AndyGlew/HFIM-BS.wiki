@@ -4,6 +4,10 @@ this page for raw captures. see [[#raw capture detail]]
 
 xxx
 
+I am using xxx to separate these blurbs because that’s easy to type on my iPhone keyboard. Three dashes – – – is similarly easy to dictate.
+
+xxx
+
 it is annoying that when I am dictating using the keyboard dictation interface on my iPhone that I have to press two buttons with a scroll between them in order to save: the “done button“ for the dictation, scroll down and then hit the save button for this Wicki. While I contend that speech recognition can be human friendly, it often requires more crap that is unnecessary when typing
 
 xxx
