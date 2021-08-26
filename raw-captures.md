@@ -2,6 +2,8 @@ this page for raw captures. see [[#raw capture detail]]
 
 # capture here
 
+A pattern: in a wiki I start entering a blurb in an existing page. I realize the blurb is growing too long, and I want to reflector it into a page of its own. Leaving behind a link to the new page and some explanatory text, or possibly a section, sometimes a section who is heading is it self a link to the new page, with some explanatory text in the section. This is a common action. It would be good if there was a standard way of doing it. it is in efficient to have to select the entire blurb, go to the new page, paste it possibly with some edits, go back to the original and delete everything except the very beginning. If one could select more than one type of thing. eg the text that needs to be deleted and moved to the new page, and the text that needs to be copied and moved to the new page. Conceptually to different colors painted as selection areas
+
 xxx
 
 I am using xxx to separate these blurbs because that’s easy to type on my iPhone keyboard. Three dashes – – – is similarly easy to dictate.
