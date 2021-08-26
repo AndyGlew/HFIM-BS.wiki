@@ -2,6 +2,19 @@ this page for raw captures. see [[#raw capture detail]]
 
 # capture here
 
+– – –
+IIRC are used to have some JavaScript bookmarks in browser that ran client side and did what I am doing with this capture shortcut in iOS, but which also did things like inserting dates and headings in the Wicki.
+
+I doubt that a WebKit enabled browser like Safari or chrome on iOS allows client side JavaScript in bookmarks, although I would be agreeably surprised. But I could probably do it by invoking a Pythonista script
+
+– – –
+
+I want to use “hey Siri“ voice control on both my iPhone and my Apple Watch. But “hey Siri“ is the wake up utterance for both. The different devices need different names.
+
+At the moment I live with us by using “hey – Siri“ on my watch I’m not using it on my phone at all, instead using home button press on the phone
+
+– – –
+
 A pattern: in a wiki I start entering a blurb in an existing page. I realize the blurb is growing too long, and I want to reflector it into a page of its own. Leaving behind a link to the new page and some explanatory text, or possibly a section, sometimes a section who is heading is it self a link to the new page, with some explanatory text in the section. This is a common action. It would be good if there was a standard way of doing it. it is in efficient to have to select the entire blurb, go to the new page, paste it possibly with some edits, go back to the original and delete everything except the very beginning. If one could select more than one type of thing. eg the text that needs to be deleted and moved to the new page, and the text that needs to be copied and moved to the new page. Conceptually to different colors painted as selection areas
 
 xxx
