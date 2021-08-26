@@ -4,6 +4,8 @@ this page for raw captures. see [[#raw capture detail]]
 
 Perhaps I should do my Roth captures into a private area, and then move them to a public area. Even I can get embarrassed by how messy they are. Also, some common speech Mr. recognition errors are actually quite rude or could be misconstrued. But it is also fun but this is an example of an HFAIM issue, they need to be able to capture stuff as quickly as possible
 
+This shows how it would be desirable to be able to enter a blurb/capture a blur, and then only after the entry decide where it goes. It is bogus to have to decide upfront how sensitive something is, since it is very active capture or composition that may evolve. Of course, capturing into a text editor and then copy pasting accomplishes the same thing, but he’s a hassle unless fully automated. And I have not yet fully automated it
+
 —-
 
 Too bad I cannot script an iOS shortcut to input the time and date at the top of such a quick edit Web link. Of course it’s just a simple matter of programming
