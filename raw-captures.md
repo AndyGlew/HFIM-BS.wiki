@@ -3,9 +3,21 @@ this page for raw captures. see [[#raw capture detail]]
 # capture here
 
 – – –
-IIRC are used to have some JavaScript bookmarks in browser that ran client side and did what I am doing with this capture shortcut in iOS, but which also did things like inserting dates and headings in the Wicki.
+IIRC are used to have some JavaScript bookmarklets in browser that ran client side and did what I am doing with this capture shortcut in iOS, but which also did things like inserting dates and headings in the Wicki.
 
-I doubt that a WebKit enabled browser like Safari or chrome on iOS allows client side JavaScript in bookmarks, although I would be agreeably surprised. But I could probably do it by invoking a Pythonista script
+I doubt that a WebKit enabled browser like Safari or chrome on iOS allows client side JavaScript in bookmarklets on the homeoage although I would be agreeably surprised. But I could probably do it by invoking a Pythonista script
+
+…Later: web searching Find pages that say that safari on iOS can do JavaScript bookmarklet’s, although when I try the recipes I get permission errors. Tbd investigate, possibly content  filter. more aggressive error messages when the bookmarklet URLs are saved to the iOS homepage. Tbd: more investigation, possibly a shortcut to a bookmarklet on the homepage, or a shortcut that invokes A bookmarklet rather than having the bookmarklet on the homepage.
+
+ah, security…
+
+– – –
+
+I am in comfortable with how much customization I am making to my iPhone and watch. I so far have 280 iOS shortcuts. Full iPhone back up/restore, but I have not yet found a way to back up just the shortcuts, nor any way to differ them. add to that homepage folder structure, which I have already learned the hard way gets lost when you uninstall and reinstall an application like shortcuts. Which you apparently have to do to cope with problems synchronizing shortcuts between Apple Watch and iPhone. I thought you don’t lose the Shortcuts, that is backed up, you do lose the customizations where shortcuts on the homepage are placed into different folders
+
+I suppose this is not so much HFIM for ordinary users, but HFIM for, not exactly programmers, but users who want to use just a little bit of power and customization.
+
+Why do so many “friendly“ user interfaces not provide any way to version control and diff? probably because the user interfaces for version control and diff are not human friendly to ordinary users
 
 – – –
 
