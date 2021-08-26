@@ -3,6 +3,40 @@ this page for raw captures. see [[#raw capture detail]]
 # capture here
 
 – – –
+
+BTW the reason I have so many iOS shortcuts, 280, Is that I was Shortcuts currently have very limited or actually no parameterization, from the voice command into the shortcut
+
+where as in dragon can do
+
+set text size {small, normal, large}
+
+Letting one definition create three different speech command utterances, AFAIK in iOS Shortcuts you need to define three different shortcuts.
+
+but dragons “list“ parameterization is by no means the best. One big advantage of the AHK scripts that my Dragon speech commands invoke is that I can use regular expressions handle  misrecognitionsand also places where I simply am inconsistent in what I say when I want to invoke the speech commands
+
+eg
+
+log walk(,ed,ing)( the)? dog
+
+One regular expression corresponding to two dragon list commands and six iOS shortcuts
+
+I am certainly not creating all of the combinatoric explosion in either dragon or iOS, but I am creating extra copies for the most common ones
+
+AI natural language understanding might avoid much of the need for this, but regular expressions are easy
+
+– – –
+
+It would be nice to have a record of what a speech recognition system entered, with its misrecognitions, and what it finally ended up after I fixed the most egregious errors. I have this in my AHK logs, but not for normal dictation on either PC or iPhone
+
+– – –
+
+I suspect that the iPhone speech recognition has limited learning, e.g. when I say wiki and I get Wicki, I have seen some Evidence that iPhone speech recognition they produce WIKI if there are a lot of wikis on the page
+
+I fear that not correct it down is Miss training recognition engine that Wicki is the correct spelling
+ 
+On my PC at least I can remove Wicki from my vocabulary
+
+– – –
 IIRC are used to have some JavaScript bookmarklets in browser that ran client side and did what I am doing with this capture shortcut in iOS, but which also did things like inserting dates and headings in the Wicki.
 
 I doubt that a WebKit enabled browser like Safari or chrome on iOS allows client side JavaScript in bookmarklets on the homeoage although I would be agreeably surprised. But I could probably do it by invoking a Pythonista script
