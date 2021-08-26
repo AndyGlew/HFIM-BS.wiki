@@ -67,3 +67,7 @@ DESIGN  PRINCIPLE:
 
 Predicates  solve some of the important problems with tagging over the long-term. such as [[terminology evolves,  and tags must also]].
 Predicates can be age classified.
+
+= [[Ownership, Tags, and Predicates]] =
+
+One way in which tags and predicates differ may be in “ownership”, or where they are administered
