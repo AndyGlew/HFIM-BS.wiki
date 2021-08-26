@@ -18,4 +18,14 @@ UID.U vs UID.O
 
 or O.UID versus U.UID
 
+this lets us use the familiar Acronym UID standing for unique identifier, with brief shortened qualification as to what is being unique Lee identified
+
+—-
+
+note that if we consider users to be objects, it makes sense that a unique user ID is a special case of a unique object ID.
+
+Of course, human users are not objects within the HFIM system. but human users probably have descriptor objects within the HFIM system.
+
+—-
+
 (see [[punctuation in mnemonics and acronyms]])
