@@ -1,6 +1,6 @@
 this page for raw captures. see [[#raw capture detail]]
 
-—- capture here —-
+# capture here —-
 
 = raw capture detail
 
