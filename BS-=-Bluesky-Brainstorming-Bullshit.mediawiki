@@ -1,3 +1,11 @@
+== Personal Experiment Managers ==
+
+I am into [[QS (Quantified Self)]]. 
+Analyzing data is a large part of my job  and my skill set.
+So why not apply that skill to improving my health and happiness?
+
+
+
 == [[Tags and Labels]] ==
 
 BTW,  from my point of view [[Gmail labels are tags]].
