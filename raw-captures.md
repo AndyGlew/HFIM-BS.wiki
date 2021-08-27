@@ -4,6 +4,15 @@ this page for raw captures. see [[#raw capture detail]]
 
 – – –
 
+[[UIDs and Integrity]]
+
+– – –
+
+How about UID! or U!D as abbreviations for unique ID? :-)
+
+
+– – –
+
 BTW the reason I have so many iOS shortcuts, 280, Is that I was Shortcuts currently have very limited or actually no parameterization, from the voice command into the shortcut
 
 where as in dragon can do
