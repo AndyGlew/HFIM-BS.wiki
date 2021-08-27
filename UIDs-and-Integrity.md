@@ -71,5 +71,5 @@ while I centralized HFIM system may have a single concept of preferred/authorita
 A reference to an object may be to a particular instance, or to any of the valid instances at any point in time, disambiguated
 
 
-
+these considerations are very similar to the mercurial DVCS’s concept of multiple heads
 
