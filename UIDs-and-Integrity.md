@@ -46,3 +46,30 @@ which is quite similar to what happens when a document it’s self is split, not
 This looks doable. Handling both integrity hashes and attestation signatures, in a world where unique IDs are essentially random numbers not directly drive from content.
 
 But for my shorter term goals, I don’t really need to worry about this too much, so I can just talk about unique IDs omit the integrity/hash/signature considerations, in the interest of reducing verbiage
+
+—-
+
+
+let me try to get some terminology:
+
+objects are associated with supposedly unique identifiers
+
+different objects with different object unique identifiers  can have exactly the same content
+
+there may be multiple instances or versions of any given object, All associated with the same object unique identifier
+
+these instances/versions will probably usually have different content, but occasionally will have the same. E.g. original, edited, reverted to original
+
+some of these instances will be organized into version history graphs, not necessarily fully connected.
+
+simplest case is when there is one and only one object instance/version valid at any particular time or point in history.
+
+but it can also happen that multiple instances will be candidates for the preferred or authoritative the version I have any particular point in time
+
+while I centralized HFIM system may have a single concept of preferred/authoritative version, in a D centralized system different users may have different preferences.
+
+A reference to an object may be to a particular instance, or to any of the valid instances at any point in time, disambiguated
+
+
+
+
