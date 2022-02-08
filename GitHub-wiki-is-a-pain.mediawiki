@@ -1,4 +1,4 @@
-=  I want to like it, but ... =
+= I want to like it, but ... =
 It hurts me that I find  it a pain to use the GitHub wiki.
 * I've been a  wiki user and evangelist since 1996 - the first public wiki was March 1995 https://en.wikipedia.org/wiki/Ward_Cunningham
 * I think that [[the wiki approach can solve many problems, with suitable extensions]]
@@ -10,6 +10,10 @@ I would really like to like the GitHub wikis.
 But try as I might, whenever I try to use it I get frustrated and then give up for a few months.
 
 This page to try to  figure out why I  find the GitHub wiki so frustrating.
+
+= CONCLUSION =
+
+Probably most of these things I complain about about the GitHub wiki are generic to many other wikis. Nevertheless, some value in collecting them here, as I bang my head against them.  If nothing else, shows me what my current hot buttons are, and helps prioritize if I ever have  enough copious free time to fix these issues.
 
 =  Is it just my computeritis? =
 
@@ -54,9 +58,32 @@ it is also nice to just be able to do something like WYSIWYG editing for table i
 
 ...
 
+== Renaming Pages ==
 
-= CONCLUSION =
+Again, I'm spoiled  by OneNote and  Confluence.
 
-Probably most of these things I complain about about the GitHub wiki are generic to so many other wikis. Nevertheless, some value in collecting them here, as I bang my head against them.
+It sucks that when you rename a page in the GitHub wiki all the referrers need to be updated
+
+TBD:  less painful when I do it off-line inside emacs
+
+Note:  renaming when off-line disconnect or partitioned is IMHO now an almost solved problem.   but of course, almost nobody solves it, although Confluence comes closest AFAIK.
+
+== Page Name Flexibility ==
+
+Auto linking URLs,  hiding the ugly parts:
+http://ugly.net/blah-blah/nice-part --> [nice-part]
+
+Auto linking case  sensitive or not:
+The [capitalization of phrases] inside text is often not the capitalization you want when that phrase becomes a page name  --> [Capitalization of Phrases].
+
+Auto linking plural or not
+[Foobars] -->  [Foobar]
+
+TBD:  while it might be nice to have a link [Foobars]  automatically linked to [Foobar],  it may not be necessary
+1. if there is support at link creation time to suggest links
+2. and renaming support
+
+
+
 
 
