@@ -83,6 +83,8 @@ TBD:  while it might be nice to have a link [Foobars]  automatically linked to [
 1. if there is support at link creation time to suggest links
 2. and renaming support
 
+= [[Copy/Paste Formatted Text Often Fails to/from GitHub Wiki]] =
+
 
 
 
