@@ -149,6 +149,51 @@ And can commonly be moved around by copy/paste
 
 The GitHub wiki seems to support this: ± <-- Unicode plus minus
 
+
+# Links
+
+There are too many link formats \[Single bracket links\],
+\[\[Double bracket links\]\].
+
+For plain ASCII interchange mostly we want a way of disabling links.
+The link syntax wrapped around the link text is usually pretty readable.
+Although it often doesn't hurt to convert something that is Not a link into a link
+to a missing page, at least it's readable, although it looks ugly
+
+Because I'm a programmer I prefer that  \[Single bracket links\]
+Not be the link syntax - I like simple code examples like
+array[index] That do not get messed up.
+
+Similarly for curly braces.
+
+# HTML \<tags\>
+
+1 of the biggest pains in moving plaintext ASCII between MarkUpDown systems is the handling of <, less than.
+
+1st, mathematics  A < B
+
+2nd, it is really disconcerting when an \<html_tag/\> completely disappears when copied to a new MarkUpDown system.
+Such complete disappearance can happen
+* if the new MarkUpDown system supports some HTML tags 
+* but not the tag in particular
+* Often because of security holes
+
+SUGGESTION: accept < and other Characters that might be HTML special characters, but completely quote them when generating HTML output
+
+It is similarly annoying when the new MarkUpDown system actually supports an \<html_tag/\>
+That the original document was trying to use as example text.
+There needs to be a simple way of indicating sample text
+
+SUGGESTION: White space between < and the tag => Not a tag. E.g. \< tag / \>
+
+A step towards more portable HTML embedding:
+
+SUGGESTION: \<\<tag/>/> or {{tag}} for simple in line HTML tags.  E.g. {{br/}} and {{p}} --> \<br/> and \<p>
+
+SUGGESTION: the standard preformatted blocks do not expand HTML \<tags>
+
+
+
 # Unlikely: colors
 
 I think it is very unlikely that there could be an interchange friendly plaintext ASCII color syntax.
