@@ -17,7 +17,7 @@ Bitching about this, thinking about the common problems, leads me to the followi
 that might be used by yet another new MarkUpDown syntax that might be a little bit friendlier 
 to such interchange.
 
-== Support plaintext indented lists ==
+# Support plaintext indented lists
 
 1 of the things I most commonly need to fix moving between MarkUpDown syntaxes is indented lists.
 In some MarkUpDown systems sublist items are indented by blanks:
@@ -39,11 +39,106 @@ SUGGESTION: this interchange friendly MarkUpDown syntax might
 * Should support unformatted blocks like asking indented lists 
    * But without making them look ugly, e.g. without shading Or boxing
    * Of course this should be optional - some sort of indication at the beginning of the list to distinguish box vs unboxed unformatted blocks
-* Similarly have an indication that the preformatted block should line graph. I.e. the preformatting should only apply to the left edge rather than the write edge.  Line wrapping would be to a left fill column beginning at the ordinary text.
+
+
+
+SUGGESTION: Left side preformatted blocks wrapping on right-sided: have an indication that the preformatted block should line graph. I.e. the preformatting should only apply to the left edge rather than the write edge.  Line wrapping would be to a left fill column beginning at the ordinary text.
+
+The above addresses MarkUpDown1 list syntaxes that are whitespace indented.
+It won't necessarily be recognized by MarkUpDown2 As a proper list,
+but at least it will look like a list in ordinary ASCII.
+
+It does not necessarily address the */**/*** style of indented lists. 
+But it is not that onerous to go and indent those by a blank space.
+Plus of course you could always create a block type.
+
 
 SUGGESTION: the usual indented list bullets *-+
 
 SUGGESTION: the usual Indented list numbers or letters 1. 2. 3. a. b. c.
+
+
+# Heading
+
+There are section heading syntaxes like 
+* Left count: # H1, ## H2, ### H3
+* Surround: = H1 =, == H2 ==, === H3 ===
+* Twiki: ---+ H1, ---++ H2, ---++ H3
+less often
+   Title
+   *****
+and also did used heading level as in AsciiDoc and to some extent reStructuredText.
+
+SUGGESTION: make it easy to leave these headers unformatted, and still functional as headers
+
+This basically requires a simple pre-formatting indication.
+Whitespace indentation => Code block is reasonable, as for indented lists,
+as long as the blocks are not unavoidably colored or framed.
+Such coloring or framing is appropriate for co-blocks, but really makes headers look ugly.
+
+SUGGESTION: whitespace indentation => preformatted block, unframed
+
+SUGGESTION: a simple nonwhite space preformatted indication, like 1st character online is a single quote or tick or |
+
+# Line Wrapping
+
+One of the most annoying problems when interchanging MarkUpDown syntax is line wrapping.
+E.g. a leftmost */**/*** list being wrapped as a paragraph.
+
+As above
+
+SUGGESTION: A simple indication of per line pre-formatting like leftmost 'single-quote.
+
+# Line and Paragraph Breaking
+
+MarkUpDown languages may perform wrapping of arbitrarily long lines
+but they typically also wrap across line boundaries
+when there is no vertical whitespace,
+because otherwise the plaintext ASCII can be really hard to read in an ordinary text editor.
+
+That's OK...  But people also often want to use hardline breaks WITHIN paragraphs.
+
+Or conversely they want to distinguish between paragraphs that have no vertical spacing
+and paragraphs that have a line of vertical spacing.
+
+SUGGESTION: provide a simple way of indicating that 2 paragraphs should have no vertical spacing between.
+Here "paragraph" is simply a line wrapping boundary.
+
+SUGGESTION: As indicated above line wrapping boundaries indicated by leftmost whitespace indentation
+or things like 'Single-quote in the leftmost column
+
+Essentially, this is putting headings and indented lists on the same level.
+
+
+# Bolding, italics, etc.
+
+Although it is widespread to have *bold words* and /italic words/
+It is by no means universal.
+
+SUGGESTION: provide a way of turning off
+
+# Unicode
+
+It might be nice to permit unicode.
+
+Not just the ASCII forms like U+003C < LESS-THAN SIGN (HTML &#60; · &lt;, &LT;)
+
+But also the UTF-8 or UTF-16 numeric encodings.
+
+Preferably UTF-8, since that seems to be most common in web browsers etc.
+And can commonly be moved around by copy/paste
+
+The GitHub wiki seems to support this: ± <-- Unicode plus minus
+
+
+
+# A modest proposal?
+
+SUGGESTION: left indentation/write wrapping? And no other formatting
+
+Much of what I would like with respect to interchange of plaintext ASCII preserving reasonable indentation And line wrapping might amount to providing a mode or command that Performs line wrapping on the write to a fill column specified by the leftmost nonwhite space ( or bullet like)
+
+SUGGESTION: in fact, a way of turning off nearly all formatting except leftmost pre-formatting/rightmost wrapping
 
 
 
