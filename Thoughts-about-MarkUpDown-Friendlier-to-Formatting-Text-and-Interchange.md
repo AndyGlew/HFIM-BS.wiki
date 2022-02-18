@@ -25,6 +25,15 @@ Much of what I would like with respect to interchange of plaintext ASCII preserv
 
 SUGGESTION: in fact, a way of turning off nearly all formatting except leftmost pre-formatting/rightmost wrapping
 
+Essentially I am suggesting an even more primitive than MarkUpDown syntax for exchange of plaintext ASCII.
+A syntax that is designed, I hope, to allow different MarkUpDown syntaxes to be imported into other MarkUpDown systems
+with minimal edit work necessary,
+but still preserving minimal readability via indentation.
+
+What might be a name for this interchange friendly not really MarkUpDown syntax?
+how about unMarkUpDown, or Minimal-Markdown
+
+
 
 # Support plaintext indented lists
 
