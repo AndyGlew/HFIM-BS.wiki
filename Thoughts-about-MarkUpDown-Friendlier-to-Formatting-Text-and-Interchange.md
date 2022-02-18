@@ -144,7 +144,7 @@ The GitHub wiki seems to support this: ± <-- Unicode plus minus
 I think it is very unlikely that there could be an interchange friendly plaintext ASCII color syntax.
 
 Lacking that, I like the good old <red>red text</red> Pseudo-HTML indication,
-Which IMHO is more readable and MarkUpDown that CSS like <p style="color:red">
+Which IMHO is more readable and MarkUpDown that CSS like < p style="color:red" >
 
 
 
