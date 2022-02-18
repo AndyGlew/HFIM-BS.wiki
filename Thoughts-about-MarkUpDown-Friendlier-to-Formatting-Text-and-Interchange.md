@@ -119,6 +119,16 @@ or things like 'Single-quote in the leftmost column
 Essentially, this is putting headings and indented lists on the same level.
 
 
+Failing a simple way of indicating line wrapping break without vertical spacing
+
+SUGGESTION: triple Empty lines => Vertically separated paragraphs
+
+SUGGESTION: Double Empty lines => paragraph Great but not vertically separated
+
+
+
+
+
 # Bolding, italics, etc.
 
 Although it is widespread to have *bold words* and /italic words/
@@ -146,7 +156,13 @@ I think it is very unlikely that there could be an interchange friendly plaintex
 Lacking that, I like the good old <red>red text</red> Pseudo-HTML indication,
 Which IMHO is more readable and MarkUpDown that CSS like < p style="color:red" >
 
+# Unlikely: Tables
 
+I think it is unlikely that there could be an interesting friendly plaintext ASCII table syntax.
+
+There are too many table syntaxes in MarkUpDown systems.
+
+SUGGESTION: preformatted text blocks.
 
 
 
