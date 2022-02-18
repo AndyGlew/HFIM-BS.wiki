@@ -9,7 +9,13 @@ Most of us have access to tools that allow some forms of text formatting:
 * Gmail
 * Outlook
 * OneNote
+* Atlassian Confluence
+beyond the [[MarkUpDown]] plain ASCII systems
+
+Intermediate 
 * emacs Org mode
+which is mostly Plaintext, but which uses Emacs faces and hidden text To be less ugly.
+However, for the point of view of copy paste formatted text Org mode amounts to [[MarkUpDown]] 
 
 NB: by "text formatting" I mean
 * mostly bulleted lists
