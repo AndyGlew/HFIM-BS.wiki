@@ -17,6 +17,15 @@ Bitching about this, thinking about the common problems, leads me to the followi
 that might be used by yet another new MarkUpDown syntax that might be a little bit friendlier 
 to such interchange.
 
+# A modest proposal? Left indentation & Right Line break wrapping
+
+SUGGESTION: left indentation/right wrapping? And no other formatting
+
+Much of what I would like with respect to interchange of plaintext ASCII preserving reasonable indentation and line wrapping might amount to providing a mode or command that Performs line wrapping on the write to a fill column specified by the leftmost nonwhite space ( or bullet like)
+
+SUGGESTION: in fact, a way of turning off nearly all formatting except leftmost pre-formatting/rightmost wrapping
+
+
 # Support plaintext indented lists
 
 1 of the things I most commonly need to fix moving between MarkUpDown syntaxes is indented lists.
@@ -132,13 +141,6 @@ The GitHub wiki seems to support this: ± <-- Unicode plus minus
 
 
 
-# A modest proposal?
-
-SUGGESTION: left indentation/write wrapping? And no other formatting
-
-Much of what I would like with respect to interchange of plaintext ASCII preserving reasonable indentation And line wrapping might amount to providing a mode or command that Performs line wrapping on the write to a fill column specified by the leftmost nonwhite space ( or bullet like)
-
-SUGGESTION: in fact, a way of turning off nearly all formatting except leftmost pre-formatting/rightmost wrapping
 
 
 
