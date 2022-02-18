@@ -12,3 +12,6 @@ is typically edited as plain ASCII text,
 whereas HTML
 is typically edited by Pseudo-WYSIWYG editors
 as in Gmail and Outlook and Atlassian Confluence.
+
+(Although course Atlassian Confluence originally Use markup in most places,
+but has moved towards a mostly WYSIWYG system leaving its original markup mostly in a few administrative pages.)
