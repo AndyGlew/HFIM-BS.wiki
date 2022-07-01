@@ -1,12 +1,12 @@
 
 
+[https://mediawiki.org MediaWiki]
 
+[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d Inbox >7d]
 
-[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d](Inbox >7d)
+[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d Inbox >30d]
 
-[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d](Inbox >30d)
-
-[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d](Inbox >90d)
+[https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d Inbox >90d]
 
 [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d++is%3AUnread](Inbox >7d Unread)
 
