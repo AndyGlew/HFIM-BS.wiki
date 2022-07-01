@@ -17,7 +17,7 @@
 
 {|
 |What
-|*
+|any
 |>7d
 |>30d
 |>90d
@@ -33,4 +33,16 @@
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d++is%3AUnread ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3AUnread ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3AUnread ?]
+|-
+|Import Inbox
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3Important ?]
+|-
+| ^ Unread
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+is%3AUnread++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d++is%3AUnread++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3AUnread++is%3Important ?]
+| [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3AUnread++is%3Important ?]
 |}
