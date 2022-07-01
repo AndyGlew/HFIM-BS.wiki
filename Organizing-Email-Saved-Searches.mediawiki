@@ -1,4 +1,5 @@
 
+A flat list of saved search URLs is a start - but I would still like to have message counts beside the items
 
 [https://mediawiki.org MediaWiki]
 
@@ -14,6 +15,12 @@
 
 [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3AUnread Inbox >90d Unread]
 
+
+<hr>
+It is nice to be able to organize the saved searches into things like tables, with age columns
+and rows for type, importance, VIPeople (eg your boss, spouse), etc.
+
+But message counts would be even nicer.
 
 {|
 |What
@@ -34,7 +41,7 @@
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3AUnread ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3AUnread ?]
 |-
-|Import Inbox
+|Important Inbox
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox++is%3Important ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A7d++is%3Important ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3Important ?]
