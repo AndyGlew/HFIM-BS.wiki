@@ -55,3 +55,11 @@ But message counts would be even nicer.  Imagine that all of the ?question marks
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A30d++is%3AUnread++is%3Important ?]
 | [https://mail.google.com/mail/u/0/#search/in%3AInbox+older_than%3A90d++is%3AUnread++is%3Important ?]
 |}
+
+
+<hr>
+
+Examples of Outlook and Thunderbird saved search folders with message counts.
+
+
+https://github.com/AndyGlew/HFIM-BS/blob/main/outlook-and-thunderbird--saved-searches--w-counts--2022-06-30_21-09-17.png
