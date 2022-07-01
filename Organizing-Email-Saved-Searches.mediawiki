@@ -20,7 +20,7 @@ A flat list of saved search URLs is a start - but I would still like to have mes
 It is nice to be able to organize the saved searches into things like tables, with age columns
 and rows for type, importance, VIPeople (eg your boss, spouse), etc.
 <br/>
-
+<br/>
 
 But message counts would be even nicer.  Imagine that all of the ?question marks where message counts - up-to-date if possible, or even ? if not yet known.
 
