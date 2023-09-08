@@ -1,9 +1,15 @@
 Welcome to the HFIM-BS wiki:
 * HFIM = Human Friendly Information Management
 * BS =  BrainStorm/BlueSky (also probably the smelly sort of BS)
-* [[About this HFIM-BS wiki]] - why so named,  administrivia,  incoming catchall unorganized items...
+* [[About this HFIM-BS wiki]] - why so named, administrivia, incoming catchall unorganized items...
 
 Topics: 
 * [[Wikis and HyperText]]
-* [[Better Email UIs]]
+* [[Better Email]]
+* [[Note Taking]]
+* [[Speech User Interfaces]]
+* [[Task and To Do Lists]]
+* [[Calendaring]]
+* [[Logs, Diaries, Journals]]
+* [[Case Studies]]
 
