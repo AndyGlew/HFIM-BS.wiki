@@ -1,3 +1,4 @@
+== Flat Lists - bare minimum]]
 
 A flat list of saved search URLs is a start - but I would still like to have message counts beside the items.
 
@@ -17,6 +18,9 @@ A flat list of saved search URLs is a start - but I would still like to have mes
 
 
 <hr>
+
+
+== [[Tables to Organize Saved Searches]] ==
 It is nice to be able to organize the saved searches into things like tables, with age columns
 and rows for type, importance, VIPeople (eg your boss, spouse), etc.
 <br/>
