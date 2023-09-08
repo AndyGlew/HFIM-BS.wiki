@@ -1,4 +1,4 @@
-== Flat Lists - bare minimum]]
+== Flat Lists - bare minimum ==
 
 A flat list of saved search URLs is a start - but I would still like to have message counts beside the items.
 
