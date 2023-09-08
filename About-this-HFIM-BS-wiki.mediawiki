@@ -1,10 +1,13 @@
-== [[Why the Name HFIM-BS ?]] ==
+* [[Why the Name HFIM-BS ?]]
 
-== please ignore the mess ==
+* Tolerate the mess 
+** These pages are under construction. They are therefore not as organized as I would like. 
+*** Not helped  by me  not working on this for more than 3 years. 2023-09-08:  Trying to revive
+*** Some might say that wikis are always messy, and never get truly organized. Although in some ways that is a topic of this HFIM Wiki.)
+*** Note that I do not say "please ignore the mess".   Just tolerate,  and hope that it improves 
 
-these pages are under construction. they are therefore not as organized as I would like. (Some might say that Wicki‘s are always messy, I never get truly organized. Although in some ways that is a topic of this HFIM Wiki.)
-
-=== [[Speech recognition to compose this wiki]] ===
+** [[Speech recognition to compose this wiki]]
+Contributes to the messiness
 
 == [[Catch-All]] ==
 * [[shortening long names]]
