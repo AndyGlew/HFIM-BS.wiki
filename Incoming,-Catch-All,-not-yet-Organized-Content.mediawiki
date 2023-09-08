@@ -1,8 +1,12 @@
 == [[Catch-All]] ==
 * [[shortening long names]]
+
 === [[Brain Dumps]] ===
+
 === [[BS = Bluesky Brainstorming Bullshit]] ===
+
 === [[Product Comments]] ===
+
 === [[Generic HFIM stuff]] ===
 Generically good HFIM stuff. 
 Not IMHO full-on BS.
