@@ -1,21 +1,4 @@
 == [[Why the Name HFIM-BS ?]] ==
-
-* BS =  Brainstorm/Blue Sky/Bullsh**t -   my catchall term for  forward-looking discussions, wish lists, etc.
-
-* HFIM =  Human Friendly Information Management
-
-* HFIM = PIM +  collaboration + ...
-
-I want to be able to manage personal stuff, like personal notes, email, calendar, contacts...
-
-But the term PIM = Personal Information Management  is too specific. 
-
-I want Tools that manage more than just one person's information, but tools also make collaboration and management of multiple  persons information easier.  
-
-A term like " Human Information Management"  sounds too much like HR  within a company.
-
-But I also want information management tools  for things like bibliographies and patents,  that are more human friendly than the crap that already exists. Hence "Human Friendly".  
-
 == please ignore the mess ==
 
 these pages are under construction. they are therefore not as organized as I would like. (Some might say that Wicki‘s are always messy, I never get truly organized. Although in some ways that is a topic of this HFIM Wiki.)
@@ -41,4 +24,36 @@ while I am brain dumping I might as well continue with the stuff that should be 
 A further deficit of speech recognition: to many different systems. Speech recognition on my PC using Dragon is reasonably functional. On my iPhone there are two systems, “turn on voice control“, and the dictation aspect of mini keyboards. in dragon on my PC I can mostly fix the abbreviation HFIM miss recognized as HFIN, but those fixes do not crossover to the iPhone systems. And the different iPhone systems display different recognition properties.
 
 such inconsistencies are not isolated to speech recognition. They are an obstacle to HFIN wherever such differences arise, whether on different devices, between Weber and PC, different software accessing the same HFIM, it is just especially painful for speech recognition in 2021
+
+
+
+
+== [[Catch-All]] ==
+* [[shortening long names]]
+=== [[Brain Dumps]] ===
+=== [[BS = Bluesky Brainstorming Bullshit]] ===
+=== [[Product Comments]] ===
+=== [[Generic HFIM stuff]] ===
+Generically good HFIM stuff. 
+Not IMHO full-on BS.
+Not  necessarily [[Product Comments]] / [[UNW]] / [[UNX]].
+
+I might say that I did not expect anybody to disagree with me about this [[Generic HFIM stuff]],
+but I am sure there will be people who tell me I am wrong ( if anybody bothers to be this at all).
+perhaps it is just that I don't disagree with myself too much about this, 
+whereas in BS stuff  I am  thinking out loud or at least  in the wiki on the web, 
+and expect to be often wrong -  although I hope that the exercise may lead to stuff that's right.
+
+
+
+= Incoming =
+
+== [[GitHub wiki is a pain]] ==
+
+== [[Organizing Email Saved Searches]] ==
+
+
+
+
+
 
