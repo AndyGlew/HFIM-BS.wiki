@@ -6,7 +6,6 @@
 *** Some might say that wikis are always messy, and never get truly organized. Although in some ways that is a topic of this HFIM Wiki.)
 *** Note that I do not say "please ignore the mess".   Just tolerate,  and hope that it improves 
 
-** [[Speech recognition to compose this wiki]]
-Contributes to the messiness
+** [[Speech recognition to compose this wiki]] - contributes to the messiness
 
 * [[Incoming, Catch-All, not-yet-Organized Content]]
