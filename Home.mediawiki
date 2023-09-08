@@ -1,6 +1,15 @@
-Welcome to the HFIM-BS wiki!
+Welcome to the HFIM-BS wiki:
+* HFIM = Human Friendly Information Management
+* BS =  BrainStorm/BlueSky (also probably the smelly sort of BS)
 
-== Why the Name HFIM-BS ? ==
+Topics:
+* [[Wikis and HyperText]]
+* [[Better Email UIs]]
+
+
+
+
+== [[Why the Name HFIM-BS ?]] ==
 
 * BS =  Brainstorm/Blue Sky/Bullsh**t -   my catchall term for  forward-looking discussions, wish lists, etc.
 
