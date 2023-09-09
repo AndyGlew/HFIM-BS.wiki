@@ -6,27 +6,6 @@ Actually,  disallowed for  legacy URLs, but allowed for modern [IRIs](https://en
 
 supported by many web browsers, but not all tools.
 
-To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in its usual half-assed way. 
-* See [[Wiki page name syntax]]
-   * original link, -dash  mishandled
-      * [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]]
-   * working link after -dash  restored  in wiki page title 
-      * [[Of course blank spaces should be allowed in wiki page names ‐ also dashes and hyphens]] 
-* Spaces and dashes  in the original wiki link 
-   * map to the same -hyphen character in the URL
-   * and both map to space  in the page title
-* But if the page title is manually edited to contain a -hyphen
-   * Then the UTF-8  encoding for a -hyphen, "e2 80 90" U+2010  is placed in the URL
-   * The original link is broken
-   * and the GitHub wiki's  text box does not display this differently
-
-Which is a good of the problems that can occur using unicode, and stupid software like the GitHub wiki.
-
-
-
-
-
-
 
 # Verbose
 
@@ -57,5 +36,27 @@ You can guess my opinion of such bigots.
 But I understand  house security folk in a  corporate environment might have to deal with an environment of obsolete web browsers.
 
 Punycode? ...
+
+
+# GitHub wiki example of problems supporting non-ASCII characters
+
+To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in its usual half-assed way. 
+* See [[Wiki page name syntax]]
+   * original link, -dash  mishandled
+      * [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]]
+   * working link after -dash  restored  in wiki page title 
+      * [[Of course blank spaces should be allowed in wiki page names ‐ also dashes and hyphens]] 
+* Spaces and dashes  in the original wiki link 
+   * map to the same -hyphen character in the URL
+   * and both map to space  in the page title
+* But if the page title is manually edited to contain a -hyphen
+   * Then the UTF-8  encoding for a -hyphen, "e2 80 90" U+2010  is placed in the URL
+   * The original link is broken
+   * and the GitHub wiki's  text box does not display this differently
+
+Which is a good of the problems that can occur using unicode, and stupid software like the GitHub wiki.
+
+![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/2fdf596f-9273-437c-b36c-d535116a044c)
+
 
 
