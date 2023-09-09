@@ -1,3 +1,5 @@
+
+![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/ecfabec7-d014-42d5-a8de-141b9ed41709)
 # Brief
 
 Unicode /almost/  makes it possible to embed arbitrary characters in URLs without excessive quotification.
