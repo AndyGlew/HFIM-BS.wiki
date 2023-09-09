@@ -43,7 +43,7 @@ MORAL:  round tripping, reversible, wiki page name/URL transformations should be
 
 ---
 
-Note: [[Github wiki is such a good example of bad wiki behavior that is almost unfair]]
+Note: [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
 
 
 
