@@ -17,7 +17,8 @@ Actually, given [[UID problems with off-line disconnected editing]]
 ---
 
 Case Studies: Renaming Pages
-| Case Studies | |
+
+| Case Studies | | |
 | Package | Feature | Support |
 |---|---|
 | GitHub wiki |  renaming pages |  nonexistent,  links break |
