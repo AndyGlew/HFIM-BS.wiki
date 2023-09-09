@@ -9,3 +9,6 @@ From: [[Wiki Page Name Syntax]]
 | Edit page title | Ratios like 1/n should be allowed in wiki page names |
 | Sanitized URL same | Ratios-like-1-n-should-be-allowed-in-wiki-page-names |
 
+---
+
+Note: [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
