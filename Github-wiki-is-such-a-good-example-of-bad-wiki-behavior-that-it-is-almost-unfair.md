@@ -9,7 +9,7 @@ BTW, I am of mixed mind as to whether it is "fair"  to use this GitHub wiki as e
 Good examples of GitHub wiki bad behavior:
 
 * [[Wiki page name syntax]]
-    * 
+    * [[Of course blank spaces should be allowed in wiki page names ‐ also dashes and hyphens]]
     * [[Ratios like 1/n should be allowed in wiki page names]]
        * the /  does not round-trip
 
