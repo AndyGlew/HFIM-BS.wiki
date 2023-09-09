@@ -10,3 +10,6 @@ Wiki
 * [[GitHub wiki is a pain]]
 * [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
 
+---
+
+Why am I getting garbage in this webpage?
