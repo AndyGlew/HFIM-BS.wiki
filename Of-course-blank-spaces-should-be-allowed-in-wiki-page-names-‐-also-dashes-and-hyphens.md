@@ -8,3 +8,5 @@
 
 IMHO  it is decidedly suboptimal that  page name created from the  original wiki link lost its dash.
 
+[[Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-%E2%80%90-also-dashes-and-hyphens]]
+
