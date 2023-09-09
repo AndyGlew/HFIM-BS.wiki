@@ -1,0 +1,55 @@
+# Brief
+
+Unicode /almost/  makes it possible to embed arbitrary characters in URLs without excessive quotification.
+
+Actually,  disallowed for  legacy URLs, but allowed for modern [IRIs](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier).
+
+supported by many web browsers, but not all tools.
+
+To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in its usual half-assed way. 
+* See [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]] 
+* Spaces and dashes  in the original wiki link 
+   * map to the same -hyphen character in the URL
+   * and both map to space  in the page title
+* But if the page title is manually edited to contain a -hyphen
+   * Then the UTF-8  encoding for a -hyphen, "e2 80 90" U+2010  is placed in the URL
+   * The original link is broken
+   * and the GitHub wiki's  text box does not display this differently
+
+Which is a good of the problems that can occur  using unicode, and a stupid software like the GitHub wiki.
+
+
+
+
+
+# Verbose
+
+Unicode /almost/  makes it possible to embed arbitrary characters in URLs without excessive quotification 
+*  this is disallowed by the original relevant RFCs
+*  many if not most modern web browsers allow "unicode URLs"
+**  more accurately, UCS IRIs
+
+However,  such wide character support is not universal yet.  Whether you want your wiki to be restricted is up to you.
+* this topic is [[Wiki Page Name Syntax]], 
+* but it could be generalized to  generic item syntax in a hypertext system -  which might be less concerned about connecting to obsolete web browsers
+
+
+
+[IRIs (Internationalized Resource Identifiers)](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier),  however, extend [URIs (Uniform Resource Identifiers)](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
+to use the [UCS (Universal Character Set)](https://en.wikipedia.org/wiki/Universal_Character_Set).
+UCS and unicode are almost the same.
+Includes the Basic Multilingual Plane and the Chinese characters in  GB18030.
+
+
+Given UCS  support in IRI/URLs,  it might be reasonable to map
+
+
+There are security issues  with respect to extended character sets in the URLs/IRIs, e.g.  Trojan horses, look-alikes
+*  modern web browsers "solve" this  using mechanism such as coloring
+Monoglot ASCII-centric  Anglo-Saxons  with a security bent often deprecate  extended character sets. 
+You can guess my opinion of such bigots. 
+But I understand  house security folk in a  corporate environment might have to deal with an environment of obsolete web browsers.
+
+Punycode? ...
+
+
