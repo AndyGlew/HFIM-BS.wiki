@@ -1,4 +1,9 @@
-# GitHub  handling of page names with blanks and dashes
+# Wikis frequently have trouble handling page names that contain blanks and dashes
+
+This may be one reason why  Ward Cunningham's original wiki used CamelCase  for the simplest wiki links.
+Nevertheless,  demand is very high for wiki page names  that contain blanks and other punctuation like question marks.
+
+# GitHub (mis)handling of page names with blanks and dashes
 
 Original link  in page [[Wiki Page Name Syntax]]
 
