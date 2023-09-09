@@ -27,4 +27,15 @@ Now, this might very well be a particular configuration:  GitHub wiki, Markdown 
 
 MORAL:  round tripping, reversible, wiki page name/URL transformations should be supported. Not lossy  sanitization.
 
+---
+
+BTW, I am of mixed mind as to whether it is "fair"  to use this GitHub wiki as example of poor behavior. 
+* It is undoubtedly 1 of the worst wikis around,  with some of the worst behavior with respect to sanitizing (not quotifying)  wiki page names.
+* Other wikis  are better behaved (e.g.  Atlassian Confluence, the real MediaWiki installed on Wikipedia rather than the MediaWiki syntax on GitHub)
+But the GitHub wiki is definitely a good example of bad behavior.
+
+
+
+
+
 
