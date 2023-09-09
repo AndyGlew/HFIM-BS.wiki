@@ -1,6 +1,6 @@
 | Context | Input and result |
 |--|--|
-| Original Wiki Link | [Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]|
+| Original Wiki Link | [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]] |
 | result: URL | Of-course-blank-spaces-should-be-allowed-in-wiki-page-names---also-dashes-and-hyphens |
 |             | Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-‐-also-dashes-and-hyphens |
 |             | Of-course-blank-spaces-should-be-allowed-in-wiki-page-names---also-dashes-and-hyphens |
