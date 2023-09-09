@@ -36,7 +36,8 @@ IMHO lossy sanitization of wiki page names to URLs should be avoided.
 
 Overall,  quotification cannot be avoided :-(
 * although minimizing it for the purposes of human readability is nice
-*  SHOULD:  the wiki system should provide a tool,  e.g. a web form, that mapped between  wiki page names and URL syntax
+* the wiki system should provide a tool,  e.g. a web form, that mapped between  wiki page names and URL syntax
+* inconsistent handling of quotification  is bad
 
 ---
 
