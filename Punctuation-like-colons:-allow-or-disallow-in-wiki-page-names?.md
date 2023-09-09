@@ -9,7 +9,7 @@ And happily  for this page  the GitHub wiki quotifies reasonably well:
 | page name result | Punctuation like colons: allow or disallow in wiki page names? |
 
 The only minor some optimality is that  you cannot just copy the leaf part of the URL and wrap it with  double square brackets to form a wiki link.
-You must use the []()  syntax.
+You must use the `[]()`  syntax.
 
 IMHO if it is not possible to  take the URL part and a wrap it with the standard wiki link syntax, which is usually double square brackets,
 then there should be a secondary wiki link syntax  that allows such simple copy/paste.
