@@ -45,3 +45,4 @@ Overall,  quotification cannot be avoided :-(
 
 See [[Almost arbitrary characters in URLs (IRIs) using Unicode (UCS)]]
 
+Note: [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
