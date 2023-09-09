@@ -13,3 +13,18 @@ Actually, given [[UID problems with off-line disconnected editing]]
    * I will nearly always mean [[randomized pseudo-UIDs]]
    *  with special mechanisms to handle  the existence of colliding UIDs
    *  and circumstances  when an expected UID  may not exist.
+
+---
+
+Case Studies: Renaming Pages
+| Case Studies | |
+| Package | Feature | Support |
+|---|---|
+| GitHub wiki |  renaming pages |  nonexistent,  links break |
+| GitHub wiki | UIDs  |  none |
+| Mediawiki  |  renaming pages |  some (global edit),  but AFAIK no UIDs  |
+|  MediaWiki | UIDs  |  none |
+|  Confluence  |  renaming pages |  good - UIDs + edit |
+|   Confluence | UIDs  |  yes |
+
+
