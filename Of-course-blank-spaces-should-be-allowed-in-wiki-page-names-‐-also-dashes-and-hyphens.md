@@ -1,4 +1,4 @@
-= GitHub  handling of page names with blanks and dashes =
+# GitHub  handling of page names with blanks and dashes
 | Context | Input and result |
 |--|--|
 | Original Wiki Link | [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]] |
