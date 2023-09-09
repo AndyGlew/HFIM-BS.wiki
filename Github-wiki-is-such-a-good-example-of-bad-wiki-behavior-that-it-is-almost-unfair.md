@@ -3,4 +3,12 @@ BTW, I am of mixed mind as to whether it is "fair"  to use this GitHub wiki as e
 * Other wikis  are better behaved (e.g.  Atlassian Confluence, the real MediaWiki installed on Wikipedia rather than the MediaWiki syntax on GitHub)
 But the GitHub wiki is definitely a good example of bad behavior.
 
+---
+
+Good examples of GitHub wiki bad behavior:
+
+* [[Ratios like 1/n should be allowed in wiki page names]]
+   * the /  does not round-trip
+
+
 
