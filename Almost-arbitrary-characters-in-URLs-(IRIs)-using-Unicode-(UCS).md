@@ -1,5 +1,4 @@
 
-![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/ecfabec7-d014-42d5-a8de-141b9ed41709)
 # Brief
 
 Unicode /almost/  makes it possible to embed arbitrary characters in URLs without excessive quotification.
@@ -58,6 +57,7 @@ To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in 
 
 Which is a good of the problems that can occur using unicode, and stupid software like the GitHub wiki.
 
-
-
-![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/1f0b318b-4d5d-4111-8708-b048e50a79fb)
+Below is a screenshot  of this current page showing the original link, which was  mishandled as mentioned above, 
+and the new link resulting from manually editing  to place -dash  in the title.
+They appear almost identical with respect to letters,  but they are obviously different in color because one is recognized  as a link to an existing page and the other is not
+![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/ecfabec7-d014-42d5-a8de-141b9ed41709)
