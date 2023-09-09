@@ -6,5 +6,5 @@ From: [[Wiki Page Name Syntax]]
 |       | /slash replaced by -dash: "1/n" -> "1-n"
 | Page title result | Ratios like 1 n should be allowed in wiki page names |
 |     | /slash replaced by blank: "1/n" -> "1 n" |
-|  edit page title |  Ratios like 1/n should be allowed in wiki page names |
+| Edit page title | Ratios like 1/n should be allowed in wiki page names |
 
