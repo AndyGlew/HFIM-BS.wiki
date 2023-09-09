@@ -16,7 +16,7 @@ Unicode /almost/  makes it possible to embed arbitrary characters in URLs withou
 **  more accurately, UCS IRIs
 
 However,  such wide character support is not universal yet.  Whether you want your wiki to be restricted is up to you.
-* this topic is [[Wiki Page Name Syntax]], 
+* this topic started off as [[Wiki Page Name Syntax]], 
 * but it could be generalized to  generic item syntax in a hypertext system -  which might be less concerned about connecting to obsolete web browsers
 
 
