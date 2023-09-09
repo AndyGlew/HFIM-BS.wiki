@@ -1,0 +1,6 @@
+BTW, I am of mixed mind as to whether it is "fair"  to use this GitHub wiki as example of poor wiki behavior. 
+* It is undoubtedly one of the worst wikis around,  with some of the worst behavior with respect to sanitizing (not quotifying)  wiki page names.
+* Other wikis  are better behaved (e.g.  Atlassian Confluence, the real MediaWiki installed on Wikipedia rather than the MediaWiki syntax on GitHub)
+But the GitHub wiki is definitely a good example of bad behavior.
+
+
