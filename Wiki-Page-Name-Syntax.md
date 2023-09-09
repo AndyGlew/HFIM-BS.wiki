@@ -40,5 +40,5 @@ Overall,  quotification cannot be avoided :-(
 
 ---
 
-See [[Almost arbitrary characters in URLs/IRIs using Unicode/UCS]]
+See [[Almost arbitrary characters in URLs (IRIs) using Unicode (UCS)]]
 
