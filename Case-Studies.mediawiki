@@ -3,7 +3,6 @@ Email software
 
 * [[Gmail web UI - case study]]
 * [[eM Client ‐ case study]]
-* [[Thunderbird - case study]]
 * [[Thunderbird ‐ case study
 
 Wiki 
