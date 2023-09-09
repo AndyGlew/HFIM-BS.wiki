@@ -33,6 +33,10 @@ IMHO  it is decidedly suboptimal that  page name created from the  original wiki
 | od -c | sp  342 200 220 sp |
 | cat -v | ' M-bM-^@M-^P ' |     
 
+The UTF-8 byte sequence, hex, "20 e2 80 90 20" represents the string " - " (space, hyphen, space):
+* hex 20 -> ASCII character for a space.
+* hex e2 80 90 ->  represents the Unicode character U+2010, which is a hyphen ("-").
+
 Now, this might very well be a particular configuration:  GitHub wiki, Markdown syntax,  but Markdown doesn't normally allow double square bracket  wiki links, so GitHub specific extension.  Probably, almost certainly fixable. But it's certainly a time waster.
 
 MORAL:  round tripping, reversible, wiki page name/URL transformations should be supported. Not lossy  sanitization.
