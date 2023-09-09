@@ -1,2 +1,9 @@
 
-|           | [[Of course blank spaces should be allowed in wiki page names-‐-also dashes and hyphens]] |
+| context |  input and result |
+|---|
+| original wiki link | Ratios like 1 n should be allowed in wiki page names |
+|  URL result  | [[Ratios-like-1-n-should-be-allowed-in-wiki-page-names]] |
+|       | / sign replaced by -: "1/n" -> "1-n"
+| Page title result | Ratios like 1 n should be allowed in wiki page names |
+|     | / sign replaced by blank: "1/n" -> "1 n" |
+|  edit page title | 
