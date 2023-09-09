@@ -1,0 +1,12 @@
+
+Email software
+
+* [[Gmail webpage interface]]
+* [[eM Client ‐ case study]]
+* [[Thunderbird]]
+
+Wiki 
+
+* [[GitHub wiki is a pain]]
+* [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
+
