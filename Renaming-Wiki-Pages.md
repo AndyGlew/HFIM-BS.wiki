@@ -18,14 +18,13 @@ Actually, given [[UID problems with off-line disconnected editing]]
 
 Case Studies: Renaming Pages
 
-| Case Studies | | |
 | Package | Feature | Support |
 |---|---|---|
 | GitHub wiki |  renaming pages |  nonexistent,  links break |
 | GitHub wiki | UIDs  |  none |
 | Mediawiki  |  renaming pages |  some (global edit),  but AFAIK no UIDs  |
-|  MediaWiki | UIDs  |  none |
-|  Confluence  |  renaming pages |  good - UIDs + edit |
-|   Confluence | UIDs  |  yes |
+| MediaWiki | UIDs  |  none |
+| Confluence  |  renaming pages |  good - UIDs + edit |
+|  Confluence | UIDs  |  yes |
 
 
