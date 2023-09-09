@@ -15,6 +15,9 @@ This page to try to  figure out why I  find the GitHub wiki so frustrating.
 
 Probably most of these things I complain about about the GitHub wiki are generic to many other wikis. Nevertheless, some value in collecting them here, as I bang my head against them.  If nothing else, shows me what my current hot buttons are, and helps prioritize if I ever have  enough copious free time to fix these issues.
 
+Overall: [[Github wiki is such a good example of bad wiki behavior that it is almost unfair]]
+
+
 =  Is it just my computeritis? =
 
 It is possible that  a large part of my frustration with the GitHub wiki arises because now, in 2022, I am using speech recognition as much as possible, whereas in the past, certainly 1996, I was a  classic UNIX  emacs keyboard  X Windows maven.  of course, such excessive keyboard pounding,  stretching for modifier keys, and reaching for mouse is a large part of why I have bad [[computeritis]]  and am now attempting to emphasize speech recognition more and more to reduce the  physical pain.
@@ -84,6 +87,10 @@ TBD:  while it might be nice to have a link [Foobars]  automatically linked to [
 2. and renaming support
 
 = [[Copy/Paste Formatted Text Often Fails to/from GitHub Wiki]] =
+
+
+
+---
 
 
 
