@@ -1,0 +1,1 @@
+* [[suboptimal: Gmail labels mapped to IMAP folders]]
