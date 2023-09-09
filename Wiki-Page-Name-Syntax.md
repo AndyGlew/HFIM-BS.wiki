@@ -10,6 +10,7 @@ It is desirable for wiki page names to be almost arbitrary human readable string
     *  Restoring the data in the page title broke the original link  in a way that I was unable to fix easily 
     * [[Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-‐-also-dashes-and-hyphens]]
     * [[Of course blank spaces should be allowed in wiki page names-‐-also dashes and hyphens]]
+    * [[Of course blank spaces should be allowed in wiki page names ‐ also dashes and hyphens]]
 * [[Ratios like 1/n should also be allowed in wiki page names]]
 
 Unfortunately, URLs cannot contain arbitrary characters. It is necessary to sanitize or quotify the  Wiki page names
