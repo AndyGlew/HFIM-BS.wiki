@@ -7,7 +7,8 @@ Actually,  disallowed for  legacy URLs, but allowed for modern [IRIs](https://en
 supported by many web browsers, but not all tools.
 
 To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in its usual half-assed way. 
-* See [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]] 
+* See [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]]
+* [[Of course blank spaces should be allowed in wiki page names ‐ also dashes and hyphens]] 
 * Spaces and dashes  in the original wiki link 
    * map to the same -hyphen character in the URL
    * and both map to space  in the page title
