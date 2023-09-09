@@ -6,6 +6,9 @@ is used to construct the URL https://github.com/AndyGlew/HFIM-BS/wiki/Wiki-Page-
 It is desirable for wiki page names to be almost arbitrary human readable strings
 * e.g. [[Should We Allow Wiki Page Names to Be Questions?]]
 * [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]]
+** The link above led to the creation of a page where the dash was elided  in the page title
+** Restoring the data in the page title broke the original link  in a way that I was unable to fix easily
+** 
 * [[Ratios like 1/n should also be allowed in wiki page names]]
 
 Unfortunately, URLs cannot contain arbitrary characters. It is necessary to sanitize  the  Wiki page names
