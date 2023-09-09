@@ -58,7 +58,6 @@ To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in 
 
 Which is a good of the problems that can occur using unicode, and stupid software like the GitHub wiki.
 
-![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/2fdf596f-9273-437c-b36c-d535116a044c)
 
 
-
+![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/1f0b318b-4d5d-4111-8708-b048e50a79fb)
