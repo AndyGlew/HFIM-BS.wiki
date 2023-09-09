@@ -1,4 +1,4 @@
-
+From: [[Wiki Page Name Syntax]]
 | context |  input and result |
 |---|---|
 | original wiki link | Ratios like 1 n should be allowed in wiki page names |
