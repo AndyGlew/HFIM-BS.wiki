@@ -20,7 +20,7 @@ Case Studies: Renaming Pages
 
 | Case Studies | | |
 | Package | Feature | Support |
-|---|---|
+|---|---|---|
 | GitHub wiki |  renaming pages |  nonexistent,  links break |
 | GitHub wiki | UIDs  |  none |
 | Mediawiki  |  renaming pages |  some (global edit),  but AFAIK no UIDs  |
