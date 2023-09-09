@@ -1,4 +1,6 @@
 It is a really really really good idea to have a mechanism for renaming wiki pages.
+* If renaming is hard, people will avoid renaming, and your wiki page names will  often make no sense
+* Renaming must be easy, not just renaming page, but also fixing links that may or may not use the original page name
 
 Not just global edit  of the wiki content.
 
