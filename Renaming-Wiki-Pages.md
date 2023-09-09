@@ -6,3 +6,10 @@ Not just global edit  of the wiki content.
 *  or if you permit [[off-line disconnected editing]]
 
 [[UIDs are the best way to handle page renaming]]
+*  true UIDs solve the page renaming problem
+   *  however  issues remain "page splitting"  and/or  UID missing
+Actually, given [[UID problems with off-line disconnected editing]]
+* When I say [[UIDs]]  
+   * I will nearly always mean [[randomized pseudo-UIDs]]
+   *  with special mechanisms to handle  the existence of colliding UIDs
+   *  and circumstances  when an expected UID  may not exist.
