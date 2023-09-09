@@ -14,7 +14,8 @@ Original link  in page [[Wiki Page Name Syntax]]
 |           | [[Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-‐-also-dashes-and-hyphens]] |
 | result: Page Title | Of course blank spaces should be allowed in wiki page names also dashes and hyphens |
 | copying link | Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-%E2%80%90-also-dashes-and-hyphens |
-|              | [...](Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-%E2%80%90-also-dashes-and-hyphens)
+|              | [...](Of-course-blank-spaces-should-be-allowed-in-wiki-page-names-%E2%80%90-also-dashes-and-hyphens)  |
+| | [[Of course blank spaces should be allowed in wiki page names - also dashes and hyphens]] |
 
 IMHO  it is decidedly suboptimal that  page name created from the  original wiki link lost its dash. Worse,  I managed to "lose" the page  as a result of these non-round-trip  transformations of the page name. And at the moment, I cannot create an ordinary  double square bracket  wiki link to this page.
 
