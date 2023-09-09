@@ -1,9 +1,9 @@
 
 Email software
 
-* [[Gmail webpage interface]]
+* [[Gmail web UI - case study]]
 * [[eM Client ‐ case study]]
-* [[Thunderbird]]
+* [[Thunderbird - case study]]
 
 Wiki 
 
