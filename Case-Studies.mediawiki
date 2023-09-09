@@ -12,3 +12,5 @@ Wiki
 ---
 
 Why am I getting garbage in this webpage?
+
+Unicode mishandling perhaps?
