@@ -61,4 +61,4 @@ Which is a good of the problems that can occur using unicode, and stupid softwar
 ![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/ecfabec7-d014-42d5-a8de-141b9ed41709)
 Above is a  screen-clip of  the rendered current page showing the original link, which was  mishandled as mentioned above, 
 and the new link resulting from manually editing  to place -dash  in the title.
-They appear almost identical with respect to letters,  but they are obviously different in color because one is recognized  as a link to an existing page and the other is not
+They appear almost identical with respect to letters,  but they are obviously different in color because one is recognized  as a link to an existing page and the other is not. The original link was plain ASCII,  and was not round-tripped;  the new link contains UTF-8 non-ASCII, and can be round-tripped.
