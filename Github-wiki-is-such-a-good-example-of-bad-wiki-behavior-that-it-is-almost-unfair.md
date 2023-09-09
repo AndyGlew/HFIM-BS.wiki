@@ -7,9 +7,9 @@ But the GitHub wiki is definitely a good example of bad behavior.
 
 Good examples of GitHub wiki bad behavior:
 
-* [[Ratios like 1/n should be allowed in wiki page names]]
-   * the /  does not round-trip
-
+* [[Wiki page name syntax]]
+    * [[Ratios like 1/n should be allowed in wiki page names]]
+       * the /  does not round-trip
 
 
 
