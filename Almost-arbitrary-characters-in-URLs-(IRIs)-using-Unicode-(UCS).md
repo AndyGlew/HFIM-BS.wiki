@@ -57,6 +57,9 @@ To my surprise,  the GitHub wiki supports  non-ASCII characters in URI/IRIs  in 
 
 Which is a good of the problems that can occur using unicode, and stupid software like the GitHub wiki.
 
+Note: if  a UID is embedded in the URL  as well as the page name, the broken links described above would not have occurred.
+See [[Renaming-Wiki-Pages]] (which is a wiki page link quite likely to break if I rename the page to include UID).
+
 
 ![Example visually similar URLs with invisible  unicode -dash](https://github.com/AndyGlew/HFIM-BS/assets/10249637/ecfabec7-d014-42d5-a8de-141b9ed41709)
 Above is a  screen-clip of  the rendered current page showing the original link, which was  mishandled as mentioned above, 
